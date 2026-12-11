@@ -78,7 +78,10 @@ a { color: inherit; }
 .actions { display: flex; align-items: center; gap: 8px; padding: 10px 14px 14px; flex-wrap: wrap; }
 .src { text-decoration: none; font-size: 13px; font-weight: 600; padding: 7px 12px; border: 1px solid var(--line); border-radius: 99px; display: inline-flex; gap: 5px; align-items: center; background: transparent; }
 .src:active { background: var(--line); }
-.done { margin-inline-start: auto; display: inline-flex; align-items: center; gap: 8px; border: 0; background: var(--ok); color: #fff; font-weight: 700; font-size: 15px; padding: 10px 18px 10px 20px; border-radius: 99px; box-shadow: 0 4px 14px color-mix(in srgb, var(--ok) 40%, transparent); }
+.votes { margin-inline-start: auto; display: inline-flex; align-items: center; gap: 8px; }
+.less { border: 1px solid var(--line); background: transparent; color: var(--muted); width: 42px; height: 42px; border-radius: 50%; font-size: 17px; font-weight: 700; line-height: 1; display: grid; place-items: center; }
+.less:active { transform: scale(.92); background: var(--line); }
+.done { display: inline-flex; align-items: center; gap: 8px; border: 0; background: var(--ok); color: #fff; font-weight: 700; font-size: 15px; padding: 10px 18px 10px 20px; border-radius: 99px; box-shadow: 0 4px 14px color-mix(in srgb, var(--ok) 40%, transparent); }
 .done:active { transform: scale(.96); }
 .done .tick { font-size: 18px; line-height: 1; }
 
@@ -127,3 +130,17 @@ body.locked.show-read .lock { display: none; }
 .lock-card h2 { margin: 2px 0 6px; font-size: 22px; }
 .lock-card p { margin: 0 0 8px; color: var(--ink); font-size: 16px; }
 .lock-card small { color: var(--muted); }
+
+/* medical study + video cards */
+.tag.alt { color: #0a7a8a; background: color-mix(in srgb, #0a9fb5 14%, transparent); }
+.meta-line { font-size: 12.5px; font-weight: 600; color: var(--muted); margin: -2px 0 10px; padding: 6px 10px; border-radius: 10px; background: color-mix(in srgb, var(--accent) 7%, transparent); direction: rtl; }
+.card.study .body h2 { font-size: 19px; }
+.stage { position: relative; aspect-ratio: 16 / 9; background: #111; }
+.stage img, .stage iframe { width: 100%; height: 100%; object-fit: cover; display: block; border: 0; }
+.playbtn { position: absolute; inset: 0; margin: auto; width: 64px; height: 64px; border-radius: 50%; border: 0; background: rgba(255,255,255,.92); color: #d00; font-size: 26px; padding-inline-start: 4px; box-shadow: 0 6px 22px rgba(0,0,0,.4); }
+.playbtn:active { transform: scale(.94); }
+
+/* "less interesting" tab */
+.tab b.neg { background: #8b8b96; }
+.taste { background: var(--card); border-radius: 16px; padding: 12px 14px; margin: 0 0 12px; box-shadow: var(--shadow); font-size: 14px; }
+.taste b { display: block; margin-bottom: 4px; }

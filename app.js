@@ -6,6 +6,10 @@
   const params = new URLSearchParams(location.search);
   const LOCK_MIN = params.has('nolock') ? 0 : (parseFloat(params.get('lock')) || 15); // minutes of scrolling per update
   const KEEP_READ_DAYS = 14;
+  const KEEP_LESS_DAYS = 30;
+  // Optional: where "like / dislike" events are also sent so the editor on the Mac can learn from them.
+  // Empty = everything stays on this phone only. (Turned on later, only with the owner's approval.)
+  const FEEDBACK_URL = '';
 
   // ---------- tiny helpers ----------
   const $ = (s) => document.querySelector(s);
@@ -41,7 +45,10 @@
 
   // ---------- state ----------
   let feed = null;
-  let readMap = store.get('read', {});      // id -> {at, item}
+  let readMap = store.get('read', {});      // id -> {at, item}   (✓ more interesting)
+  let lessMap = store.get('less', {});      // id -> {at, item}   (✗ less interesting)
+  let prefs = store.get('prefs', { cat: {}, src: {}, topic: {} });  // {key: {up, down}}
+  let outbox = store.get('outbox', []);     // events waiting to be sent to FEEDBACK_URL
   let tab = 'feed';
   let filter = 'all';
   let spent = 0;                              // seconds spent scrolling this edition
@@ -50,9 +57,63 @@
   // prune old read items
   const cutoff = Date.now() - KEEP_READ_DAYS * 864e5;
   for (const id of Object.keys(readMap)) if (readMap[id].at < cutoff) delete readMap[id];
+  const cutoffLess = Date.now() - KEEP_LESS_DAYS * 864e5;
+  for (const id of Object.keys(lessMap)) if (lessMap[id].at < cutoffLess) delete lessMap[id];
 
   const cat = (id) => (feed.categories && feed.categories[id]) || { he: id, emoji: '•' };
-  const unreadItems = () => feed.items.filter((i) => !readMap[i.id]);
+  const unreadItems = () => feed.items.filter((i) => !readMap[i.id] && !lessMap[i.id]);
+  const TOPIC_HE = { retina: 'רשתית', cataract: 'קטרקט' };
+  const keysOf = (item) => [
+    ['cat', item.category],
+    ...(item.sources || []).filter((s) => s.name !== 'DOI').map((s) => ['src', item.category + '|' + s.name]),
+    ...(item.topic ? [['topic', item.topic]] : []),
+  ];
+
+  // ---------- learning from ✓ (more interesting) and ✗ (less interesting) ----------
+  function learn(item, up) {
+    keysOf(item).forEach(([kind, key]) => {
+      const rec = (prefs[kind][key] = prefs[kind][key] || { up: 0, down: 0 });
+      rec[up ? 'up' : 'down'] += 1;
+    });
+    store.set('prefs', prefs);
+    if (FEEDBACK_URL) {
+      outbox.push({ t: new Date().toISOString(), a: up ? 'up' : 'down', id: item.id, c: item.category, s: (item.sources || []).map((x) => x.name), h: item.headline });
+      store.set('outbox', outbox.slice(-200));
+      flushOutbox();
+    }
+  }
+  function unlearn(item, up) {
+    keysOf(item).forEach(([kind, key]) => {
+      const rec = prefs[kind][key];
+      if (rec) rec[up ? 'up' : 'down'] = Math.max(0, rec[up ? 'up' : 'down'] - 1);
+    });
+    store.set('prefs', prefs);
+  }
+  async function flushOutbox() {
+    if (!FEEDBACK_URL || !outbox.length) return;
+    const batch = outbox.slice();
+    try {
+      const r = await fetch(FEEDBACK_URL, { method: 'POST', body: batch.map((e) => JSON.stringify(e)).join('\n'), keepalive: true });
+      if (r.ok) { outbox = outbox.slice(batch.length); store.set('outbox', outbox); }
+    } catch (e) { /* offline: try again next time */ }
+  }
+  // score in [-1, 1]; stays near 0 until there are a few votes, so one tap never reshuffles everything
+  const score = (kind, key) => {
+    const r = (prefs[kind] || {})[key];
+    return r ? (r.up - r.down) / (r.up + r.down + 3) : 0;
+  };
+  function rankOf(item, index) {
+    const srcs = (item.sources || []).filter((s) => s.name !== 'DOI');
+    const sScore = srcs.length ? srcs.reduce((a, s) => a + score('src', item.category + '|' + s.name), 0) / srcs.length : 0;
+    return index - 8 * score('cat', item.category) - 4 * sScore - (item.topic ? 4 * score('topic', item.topic) : 0);
+  }
+  function tasteSummary() {
+    const rows = (kind, label) => Object.entries(prefs[kind] || {}).map(([k, r]) => ({ k, label: label(k), n: r.up + r.down, s: score(kind, k) })).filter((x) => x.n >= 2);
+    const all = [...rows('cat', (k) => cat(k).he), ...rows('topic', (k) => TOPIC_HE[k] || k)];
+    const likes = all.filter((x) => x.s > 0.15).sort((a, b) => b.s - a.s).slice(0, 3).map((x) => x.label);
+    const dislikes = all.filter((x) => x.s < -0.15).sort((a, b) => a.s - b.s).slice(0, 3).map((x) => x.label);
+    return { likes, dislikes };
+  }
 
   // ---------- media carousel ----------
   function carousel(images, alt) {
@@ -93,16 +154,21 @@
   // ---------- cards ----------
   function head(item) {
     const c = cat(item.category);
-    const names = item.type === 'podcast' ? (item.show || '') : (item.sources || []).map((s) => s.name).join(' · ');
+    const names = item.type === 'podcast' ? (item.show || '')
+      : item.type === 'video' ? (item.channel || '')
+      : (item.sources || []).filter((s) => s.name !== 'DOI').map((s) => s.name).join(' · ');
     return h('div', { class: 'card-head' },
       h('div', { class: 'avatar' }, h('span', {}, c.emoji)),
       h('div', { class: 'who' }, h('b', {}, names), h('small', {}, rel(item.time))),
+      item.topic ? h('span', { class: 'tag alt' }, TOPIC_HE[item.topic] || item.topic) : null,
       h('span', { class: 'tag' }, c.he));
   }
 
   function doneButton(item, card) {
-    return h('button', { class: 'done', type: 'button', onclick: () => markRead(item, card) },
-      h('span', { class: 'tick' }, '✓'), 'נקרא');
+    return h('span', { class: 'votes' },
+      h('button', { class: 'less', type: 'button', 'aria-label': 'פחות מעניין', title: 'פחות מעניין אותי', onclick: () => markLess(item, card) }, '✕'),
+      h('button', { class: 'done', type: 'button', onclick: () => markRead(item, card) },
+        h('span', { class: 'tick' }, '✓'), 'נקרא'));
   }
 
   function articleCard(item) {
@@ -133,24 +199,65 @@
     return card;
   }
 
-  const buildCard = (item) => (item.type === 'podcast' ? podcastCard(item) : articleCard(item));
+  function studyCard(item) {
+    const card = h('article', { class: 'card study', 'data-id': item.id, 'data-cat': item.category });
+    card.append(head(item));
+    card.append(h('div', { class: 'body' }, h('h2', {}, item.headline),
+      item.meta ? h('div', { class: 'meta-line' }, item.meta) : null,
+      (item.paragraphs || []).map((p) => h('p', {}, p))));
+    card.append(h('div', { class: 'actions' },
+      (item.sources || []).map((s) => h('a', { class: 'src', href: safeUrl(s.url), target: '_blank', rel: 'noopener noreferrer' }, s.name === 'DOI' ? 'DOI' : 'PubMed', ' ↗')),
+      doneButton(item, card)));
+    return card;
+  }
+
+  function videoCard(item) {
+    const card = h('article', { class: 'card video', 'data-id': item.id, 'data-cat': item.category });
+    card.append(head(item));
+    const thumb = (item.images || [])[0];
+    const stage = h('div', { class: 'stage' },
+      thumb ? h('img', { src: thumb, alt: item.headline, loading: 'lazy', referrerpolicy: 'no-referrer' }) : null,
+      h('button', { class: 'playbtn', type: 'button', 'aria-label': 'נגן', onclick: () => {
+        stage.replaceChildren(h('iframe', { src: 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(item.videoId) + '?autoplay=1&playsinline=1&rel=0',
+          allow: 'autoplay; encrypted-media; picture-in-picture; fullscreen', allowfullscreen: true, referrerpolicy: 'strict-origin-when-cross-origin', title: item.headline }));
+      } }, '▶'));
+    card.append(stage);
+    card.append(h('div', { class: 'body' }, h('h2', {}, item.headline), (item.paragraphs || []).map((p) => h('p', {}, p))));
+    card.append(h('div', { class: 'actions' },
+      (item.sources || []).map((s) => h('a', { class: 'src', href: safeUrl(s.url), target: '_blank', rel: 'noopener noreferrer' }, 'YouTube ↗')),
+      doneButton(item, card)));
+    return card;
+  }
+
+  const buildCard = (item) => (item.type === 'podcast' ? podcastCard(item) : item.type === 'video' ? videoCard(item)
+    : item.type === 'study' ? studyCard(item) : articleCard(item));
 
   // ---------- read state ----------
   function markRead(item, card) {
     readMap[item.id] = { at: Date.now(), item };
     store.set('read', readMap);
+    learn(item, true);
+    card.classList.add('leaving');
+    setTimeout(() => { card.remove(); renderChips(); renderEnd(); renderReadCount(); }, 330);
+  }
+  function markLess(item, card) {
+    lessMap[item.id] = { at: Date.now(), item };
+    store.set('less', lessMap);
+    learn(item, false);
     card.classList.add('leaving');
     setTimeout(() => { card.remove(); renderChips(); renderEnd(); renderReadCount(); }, 330);
   }
   function unread(id) {
-    delete readMap[id];
-    store.set('read', readMap);
+    const e = readMap[id] || lessMap[id];
+    if (e) unlearn(e.item, !!readMap[id]);
+    delete readMap[id]; delete lessMap[id];
+    store.set('read', readMap); store.set('less', lessMap);
     renderAll();
   }
   function forget(id) {
-    delete readMap[id];
-    store.set('read', readMap);
-    renderReadView(); renderReadCount();
+    delete readMap[id]; delete lessMap[id];
+    store.set('read', readMap); store.set('less', lessMap);
+    renderReadView(); renderLessView(); renderReadCount();
   }
 
   // ---------- rendering ----------
@@ -193,21 +300,39 @@
     wrap.replaceChildren();
     const ageH = (Date.now() - new Date(feed.edition.generated).getTime()) / 36e5;
     if (ageH > 10) wrap.append(h('div', { class: 'notice' }, '⚠️ העדכון האחרון היה ' + rel(feed.edition.generated) + '. ייתכן שהעדכון הבא התעכב.'));
-    unreadItems().forEach((i) => wrap.append(buildCard(i)));
+    unreadItems().map((it, idx) => ({ it, r: rankOf(it, idx) })).sort((a, b) => a.r - b.r).forEach(({ it }) => wrap.append(buildCard(it)));
     applyFilter();
   }
 
   function renderReadCount() {
     const n = Object.keys(readMap).length;
     $('#read-count').textContent = n ? n : '';
+    const m = Object.keys(lessMap).length;
+    $('#less-count').textContent = m ? m : '';
   }
 
-  function renderReadView() {
-    const wrap = $('#read-view');
-    const entries = Object.values(readMap).sort((a, b) => b.at - a.at);
+  function renderReadView() { renderList($('#read-view'), readMap, 'נקרא',
+    h('div', { class: 'end' }, h('div', { class: 'big' }, '📭'), h('b', {}, 'עדיין לא סימנת כלום כנקרא'), 'כתבות שתסמן ב־✓ יישמרו כאן ל־' + KEEP_READ_DAYS + ' ימים.')); }
+
+  function renderLessView() {
+    const wrap = $('#less-view');
+    const { likes, dislikes } = tasteSummary();
+    renderList(wrap, lessMap, 'סומן כפחות מעניין',
+      h('div', { class: 'end' }, h('div', { class: 'big' }, '🌿'), h('b', {}, 'עדיין לא סימנת כלום כפחות מעניין'),
+        'כתבות שתסמן ב־✕ יעברו לכאן, ואני אלמד מהן להציג לך פחות מהסוג הזה.'));
+    wrap.prepend(h('div', { class: 'taste' },
+      h('b', {}, 'מה למדתי עליך'),
+      likes.length || dislikes.length
+        ? [likes.length ? h('div', {}, '👍 מעניין אותך יותר: ' + likes.join(', ')) : null,
+           dislikes.length ? h('div', {}, '👎 פחות מעניין אותך: ' + dislikes.join(', ')) : null]
+        : h('div', {}, 'עוד אין מספיק סימונים. אחרי כמה ✓ ו־✕ הסדר בפיד יתחיל להשתנות לפי מה שאתה אוהב.')));
+  }
+
+  function renderList(wrap, map, whenLabel, emptyEl) {
+    const entries = Object.values(map).sort((a, b) => b.at - a.at);
     wrap.replaceChildren();
     if (!entries.length) {
-      wrap.append(h('div', { class: 'end' }, h('div', { class: 'big' }, '📭'), h('b', {}, 'עדיין לא סימנת כלום כנקרא'), 'כתבות שתסמן ב־✓ יישמרו כאן ל־' + KEEP_READ_DAYS + ' ימים.'));
+      wrap.append(emptyEl);
       return;
     }
     entries.forEach(({ at, item }) => {
@@ -216,7 +341,7 @@
       wrap.append(h('details', { class: 'read-item' },
         h('summary', {},
           thumb ? h('img', { src: thumb, alt: '', loading: 'lazy', referrerpolicy: 'no-referrer', onerror: (e) => e.target.replaceWith(h('div', { class: 'ph' }, c.emoji)) }) : h('div', { class: 'ph' }, c.emoji),
-          h('div', {}, h('div', { class: 'ttl' }, item.headline), h('div', { class: 'sub' }, c.he + ' · נקרא ' + rel(new Date(at).toISOString())))),
+          h('div', {}, h('div', { class: 'ttl' }, item.headline), h('div', { class: 'sub' }, c.he + ' · ' + whenLabel + ' ' + rel(new Date(at).toISOString())))),
         h('div', { class: 'more' },
           (item.paragraphs || []).map((p) => h('p', {}, p)),
           h('div', { class: 'row' },
@@ -226,7 +351,7 @@
     });
   }
 
-  function renderAll() { renderFeed(); renderChips(); renderReadView(); renderReadCount(); renderEdition(); }
+  function renderAll() { renderFeed(); renderChips(); renderReadView(); renderLessView(); renderReadCount(); renderEdition(); }
 
   function renderEdition() {
     const e = feed.edition;
@@ -238,10 +363,12 @@
     tab = t;
     $('#feed').hidden = t !== 'feed';
     $('#read-view').hidden = t !== 'read';
-    $('#chips').hidden = t !== 'read' ? false : true;
-    document.body.classList.toggle('show-read', t === 'read');
+    $('#less-view').hidden = t !== 'less';
+    $('#chips').hidden = t !== 'feed';
+    document.body.classList.toggle('show-read', t !== 'feed');
     document.querySelectorAll('.tab').forEach((b) => b.classList.toggle('on', b.dataset.tab === t));
     if (t === 'read') renderReadView();
+    if (t === 'less') renderLessView();
     window.scrollTo({ top: 0 });
   }
   document.querySelectorAll('.tab').forEach((b) => b.addEventListener('click', () => setTab(b.dataset.tab)));
@@ -288,6 +415,7 @@
     }
     renderAll();
     startTimer();
+    flushOutbox();
     if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
   }
   boot();
