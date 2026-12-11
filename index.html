@@ -28,11 +28,13 @@
 
   <main id="feed" class="view"></main>
   <main id="read-view" class="view" hidden></main>
+  <main id="saved-view" class="view" hidden></main>
   <main id="less-view" class="view" hidden></main>
 
   <nav class="tabs" aria-label="תצוגה">
     <button class="tab on" data-tab="feed" type="button"><span class="ico">📰</span>פיד</button>
     <button class="tab" data-tab="read" type="button"><span class="ico">✓</span>נקרא <b id="read-count"></b></button>
+    <button class="tab" data-tab="saved" type="button"><span class="ico">⭐</span>שמורים <b id="saved-count"></b></button>
     <button class="tab" data-tab="less" type="button"><span class="ico">✕</span>פחות <b id="less-count" class="neg"></b></button>
   </nav>
 
