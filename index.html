@@ -21,6 +21,14 @@
     <div class="top-row">
       <h1>הפיד שלי</h1>
       <div class="edition" id="edition" aria-live="polite"></div>
+      <button class="addbtn" id="addbtn" type="button" aria-label="הוסף קישור לכתבה שאהבת">＋ קישור</button>
+    </div>
+    <div class="addlink" id="addlink" hidden>
+      <b>כתבה שאהבת במקום אחר?</b>
+      <small>הדבק את הקישור, ואלמד מה אהבת (אתר, כותב, נושא) כדי להציע לך עוד כאלה. היא גם תישמר בלשונית שמורים.</small>
+      <input id="al-url" type="url" inputmode="url" dir="ltr" placeholder="https://..." autocomplete="off">
+      <input id="al-note" type="text" placeholder="מה אהבת בה? (לא חובה)" autocomplete="off">
+      <div class="al-row"><button id="al-ok" class="done" type="button">הוסף</button><button id="al-cancel" class="ghost" type="button">ביטול</button></div>
     </div>
     <div class="timebar" id="timebar" aria-hidden="true"><i id="timebar-fill"></i></div>
     <nav class="chips" id="chips" aria-label="נושאים"></nav>
@@ -28,6 +36,7 @@
 
   <main id="feed" class="view"></main>
   <main id="read-view" class="view" hidden></main>
+  <main id="hazinor-view" class="view" hidden></main>
   <main id="saved-view" class="view" hidden></main>
   <main id="less-view" class="view" hidden></main>
 

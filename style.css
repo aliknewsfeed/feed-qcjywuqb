@@ -162,3 +162,12 @@ body.locked.show-read .lock { display: none; }
 .note.since { background: color-mix(in srgb, #1a9d6b 11%, var(--card)); }
 .toast { position: fixed; left: 50%; bottom: calc(92px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 60; background: #222; color: #fff; padding: 10px 16px; border-radius: 99px; font-size: 14px; box-shadow: 0 6px 20px rgba(0,0,0,.35); transition: opacity .4s; }
 .toast.out { opacity: 0; }
+
+/* add-a-link panel + הצינור view */
+.addbtn { border: 1px solid var(--line); background: var(--card); border-radius: 99px; padding: 5px 12px; font-size: 13px; font-weight: 700; white-space: nowrap; }
+.addlink { margin: 0 12px 10px; padding: 12px 14px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; display: grid; gap: 8px; box-shadow: var(--shadow); }
+.addlink small { color: var(--muted); font-size: 12.5px; line-height: 1.4; }
+.addlink input { font: inherit; width: 100%; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); }
+.al-row { display: flex; gap: 8px; align-items: center; }
+.fbwrap { display: flex; justify-content: center; background: var(--card); border-radius: 16px; overflow: hidden; min-height: 400px; }
+.top-row { flex-wrap: wrap; }

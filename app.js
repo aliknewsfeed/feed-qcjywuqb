@@ -64,7 +64,7 @@
   const cutoffSaved = Date.now() - KEEP_SAVED_DAYS * 864e5;
   for (const id of Object.keys(savedMap)) if (savedMap[id].at < cutoffSaved) delete savedMap[id];
 
-  const cat = (id) => (feed.categories && feed.categories[id]) || { he: id, emoji: '•' };
+  const cat = (id) => (feed.categories && feed.categories[id]) || (id === 'link' ? { he: 'קישור שהוספת', emoji: '🔗' } : { he: id, emoji: '•' });
   const unreadItems = () => feed.items.filter((i) => !readMap[i.id] && !lessMap[i.id] && !savedMap[i.id]);
   const TOPIC_HE = { retina: 'רשתית', cataract: 'קטרקט' };
   const keysOf = (item) => [
@@ -75,7 +75,7 @@
 
   // ---------- learning from ✓ (more interesting) and ✗ (less interesting) ----------
   // kind: 'up' (✓ read), 'save' (⭐), 'share' (⤴) all count as interest; 'down' (✕) counts against.
-  function learn(item, kind) {
+  function learn(item, kind, extra) {
     const up = kind !== 'down';
     keysOf(item).forEach(([k, key]) => {
       const rec = (prefs[k][key] = prefs[k][key] || { up: 0, down: 0 });
@@ -83,7 +83,7 @@
     });
     store.set('prefs', prefs);
     if (FEEDBACK_URL) {
-      outbox.push({ t: new Date().toISOString(), a: kind, id: item.id, c: item.category, s: (item.sources || []).map((x) => x.name), h: item.headline });
+      outbox.push(Object.assign({ t: new Date().toISOString(), a: kind, id: item.id, c: item.category, s: (item.sources || []).map((x) => x.name), h: item.headline }, extra || {}));
       store.set('outbox', outbox.slice(-200));
       flushOutbox();
     }
@@ -315,8 +315,10 @@
       class: 'chip' + (filter === id ? ' on' : '') + (n ? '' : ' empty'), type: 'button',
       onclick: () => { filter = id; applyFilter(); renderChips(); window.scrollTo({ top: 0, behavior: 'smooth' }); },
     }, h('div', { class: 'ring' }, h('span', {}, emoji), n ? h('div', { class: 'n' }, n) : null), h('span', { class: 'lbl' }, label));
+    const hz = h('button', { class: 'chip', type: 'button', onclick: () => setTab('hazinor') },
+      h('div', { class: 'ring' }, h('span', {}, '📡')), h('span', { class: 'lbl' }, 'הצינור'));
     wrap.replaceChildren(chip('all', '✨', 'הכל', total), ...order.filter((c) => (feed.items || []).some((i) => i.category === c))
-      .map((c) => chip(c, cat(c).emoji, cat(c).he, counts[c] || 0)));
+      .map((c) => chip(c, cat(c).emoji, cat(c).he, counts[c] || 0)), hz);
   }
 
   function applyFilter() {
@@ -338,6 +340,61 @@
     wrap.append(h('div', { class: 'end' }, h('div', { class: 'big' }, allDone ? '🎉' : '🌿'),
       h('b', {}, allDone ? 'קראת הכל!' : 'אין עוד כתבות בנושא הזה'),
       allDone && feed.edition.next ? 'העדכון הבא ב־' + feed.edition.next : ''));
+  }
+
+  // ---------- a link you liked elsewhere: teaches the system your taste ----------
+  function hashId(str) {
+    let x = 5381;
+    for (let i = 0; i < str.length; i++) x = ((x << 5) + x + str.charCodeAt(i)) | 0;
+    return 'u' + (x >>> 0).toString(16);
+  }
+  function addLink(raw, note) {
+    let u;
+    try { u = new URL((raw || '').trim()); } catch (e) { toast('הקישור לא תקין'); return false; }
+    if (!/^https?:$/.test(u.protocol)) { toast('הקישור לא תקין'); return false; }
+    const host = u.hostname.replace(/^www\./, '');
+    const id = hashId(u.origin + u.pathname + u.search);
+    let path = u.pathname;
+    try { path = decodeURIComponent(u.pathname); } catch (e) { /* keep raw */ }
+    path = path.replace(/[-_/]+/g, ' ').trim();
+    const item = { id, type: 'link', category: 'link', headline: host + (path ? ' · ' + path.slice(0, 70) : ''),
+      paragraphs: note ? [note] : [], images: [], sources: [{ name: host, url: u.href }], time: new Date().toISOString() };
+    savedMap[id] = { at: Date.now(), item };
+    store.set('saved', savedMap);
+    learn(item, 'link', { url: u.href, note: note || '' });
+    renderSavedView(); renderReadCount();
+    toast('נוסף. אלמד מזה מה להציע לך בהמשך');
+    return true;
+  }
+  function openAddPanel(prefill) {
+    const panel = $('#addlink');
+    panel.hidden = false;
+    if (prefill) $('#al-url').value = prefill;
+    $('#al-url').focus();
+  }
+  function wireAddPanel() {
+    $('#addbtn').addEventListener('click', () => { $('#addlink').hidden ? openAddPanel() : ($('#addlink').hidden = true); });
+    $('#al-cancel').addEventListener('click', () => { $('#addlink').hidden = true; });
+    $('#al-ok').addEventListener('click', () => {
+      if (addLink($('#al-url').value, $('#al-note').value.trim())) { $('#al-url').value = ''; $('#al-note').value = ''; $('#addlink').hidden = true; }
+    });
+    const pre = params.get('add');           // e.g. from a bookmark or an iOS shortcut: ?add=<link>
+    if (pre) openAddPanel(pre);
+  }
+
+  // ---------- הצינור: the public Facebook page, shown with Facebook's own page plugin ----------
+  function renderHazinor() {
+    const wrap = $('#hazinor-view');
+    if (wrap.dataset.ready) return;
+    wrap.dataset.ready = '1';
+    const w = Math.max(250, Math.min(500, document.documentElement.clientWidth - 24));
+    const src = 'https://www.facebook.com/plugins/page.php?href=' + encodeURIComponent('https://www.facebook.com/hazinor/') +
+      '&tabs=timeline&width=' + w + '&height=1400&small_header=true&hide_cover=true&show_facepile=false';
+    wrap.append(
+      h('div', { class: 'taste' }, h('b', {}, '📡 הצינור'), 'הפוסטים האחרונים מהעמוד הציבורי בפייסבוק. התוכן נטען ישירות מפייסבוק (עם המעקב שלה), ורק כשהלשונית הזו פתוחה. ',
+        h('a', { href: 'https://www.facebook.com/hazinor/', target: '_blank', rel: 'noopener noreferrer' }, 'פתח בפייסבוק ↗')),
+      h('div', { class: 'fbwrap' }, h('iframe', { src, width: w, height: 1400, title: 'הצינור', loading: 'lazy', referrerpolicy: 'strict-origin-when-cross-origin',
+        allow: 'encrypted-media', scrolling: 'no', style: 'border:0;overflow:hidden;max-width:100%' })));
   }
 
   // ---------- morning brief ----------
@@ -443,12 +500,14 @@
     $('#read-view').hidden = t !== 'read';
     $('#less-view').hidden = t !== 'less';
     $('#saved-view').hidden = t !== 'saved';
+    $('#hazinor-view').hidden = t !== 'hazinor';
     $('#chips').hidden = t !== 'feed';
     document.body.classList.toggle('show-read', t !== 'feed');
     document.querySelectorAll('.tab').forEach((b) => b.classList.toggle('on', b.dataset.tab === t));
     if (t === 'read') renderReadView();
     if (t === 'less') renderLessView();
     if (t === 'saved') renderSavedView();
+    if (t === 'hazinor') renderHazinor();
     window.scrollTo({ top: 0 });
   }
   document.querySelectorAll('.tab').forEach((b) => b.addEventListener('click', () => setTab(b.dataset.tab)));
@@ -494,6 +553,7 @@
       return;
     }
     renderAll();
+    wireAddPanel();
     startTimer();
     flushOutbox();
     if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});

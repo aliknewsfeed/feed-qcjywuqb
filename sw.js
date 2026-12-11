@@ -1,5 +1,5 @@
 // Service worker: lets the page open offline and is the hook for phone notifications later.
-const CACHE = 'feed-shell-v2';
+const CACHE = 'feed-shell-v3';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
