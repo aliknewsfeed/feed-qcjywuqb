@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f3ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121214" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="הפיד שלי">
+  <meta name="robots" content="noindex, nofollow">
+  <title>הפיד שלי</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-row">
+      <h1>הפיד שלי</h1>
+      <div class="edition" id="edition" aria-live="polite"></div>
+    </div>
+    <div class="timebar" id="timebar" aria-hidden="true"><i id="timebar-fill"></i></div>
+    <nav class="chips" id="chips" aria-label="נושאים"></nav>
+  </header>
+
+  <main id="feed" class="view"></main>
+  <main id="read-view" class="view" hidden></main>
+
+  <nav class="tabs" aria-label="תצוגה">
+    <button class="tab on" data-tab="feed" type="button"><span class="ico">📰</span>פיד</button>
+    <button class="tab" data-tab="read" type="button"><span class="ico">✓</span>נקרא <b id="read-count"></b></button>
+  </nav>
+
+  <div class="lock" id="lock" hidden role="dialog" aria-live="polite">
+    <div class="lock-card">
+      <div class="lock-emoji">☕</div>
+      <h2>סיימת את העדכון</h2>
+      <p id="lock-msg"></p>
+      <small>אפשר לעבור ללשונית "נקרא" כדי לחזור למה שסימנת.</small>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

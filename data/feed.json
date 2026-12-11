@@ -1,0 +1,616 @@
+{
+ "edition": {
+  "id": "2026-12-11-evening",
+  "label": "עדכון ערב",
+  "next": "07:00 מחר",
+  "generated": "2026-12-11T18:09:24.785312+00:00"
+ },
+ "categories": {
+  "current": {
+   "he": "אקטואליה",
+   "emoji": "📰"
+  },
+  "politics": {
+   "he": "פוליטיקה",
+   "emoji": "🏛️"
+  },
+  "economy": {
+   "he": "כלכלה",
+   "emoji": "💹"
+  },
+  "health": {
+   "he": "בריאות",
+   "emoji": "🩺"
+  },
+  "leisure": {
+   "he": "פנאי",
+   "emoji": "☕"
+  },
+  "culture": {
+   "he": "תרבות ובידור",
+   "emoji": "🎬"
+  },
+  "ai": {
+   "he": "AI",
+   "emoji": "🤖"
+  },
+  "podcasts": {
+   "he": "פודקאסטים",
+   "emoji": "🎧"
+  }
+ },
+ "items": [
+  {
+   "id": "c4a4aa2a37",
+   "type": "article",
+   "category": "politics",
+   "headline": "היום הראשון של איזנקוט: חפיפה עם נתניהו, ישיבת ממשלה ראשונה ושיחה מטראמפ",
+   "paragraphs": [
+    "גדי איזנקוט נכנס לתפקיד אחרי שהכנסת הביעה אמון בממשלה ה־38 ברוב של 58 מול 50. בצהריים נפגש בירושלים עם נתניהו לפגישת חפיפה שנמשכה כשעתיים, בלי טקס חילופים רשמי.",
+    "לפי הדיווחים, נתניהו המליץ לא לסגת מקווי הביטחון בלבנון, סוריה ועזה ולפעול בתקיפות מול איראן, והבטיח לתמוך באיזנקוט אם יחליט לפעול שם. במקביל הודיע שיהיה “אופוזיציה נחושה”.",
+    "בישיבת הממשלה הראשונה אמר איזנקוט שיעשה הכול “עבור מי שבחר בנו ומי שלא”, והממשלה אישרה את הרכב הקבינט המדיני־ביטחוני בן שמונה השרים. בשיחת ברכה הזמין אותו טראמפ לבית הלבן."
+   ],
+   "images": [
+    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/BJ007hwFxme/BJ007hwFxme_0_0_850_479_0_large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/09/HyFUwlweXe/HyFUwlweXe_0_0_850_199_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/BJ007hwFxme/BJ007hwFxme_0_0_850_479_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/11/09/rkzq5yk0Ge/rkzq5yk0Ge_0_0_1740_991_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/02/ryFAelCkXl/ryFAelCkXl_0_0_1088_598_0_x-large.jpg"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rkojivtgqg"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/israel/383965536"
+    },
+    {
+     "name": "הארץ",
+     "url": "https://www.haaretz.co.il/news/politi/2026-12-11/ty-article/.premium/000001a2-6356-ddd5-afe6-7bd69d800000"
+    }
+   ],
+   "time": "2026-12-11T12:19:10+00:00",
+   "readMin": 0.7
+  },
+  {
+   "id": "6765e343e6",
+   "type": "article",
+   "category": "politics",
+   "headline": "מהפך במשרד החוץ: לפיד מחזיר שגריר להולנד, קאלאס בדרך לישראל – ולייטר מתפטר בוושינגטון",
+   "paragraphs": [
+    "שר החוץ יאיר לפיד הודיע שהשגריר בהולנד, צבי ופני, שהוחזר ארצה לפני כחודש בהחלטת קודמו גדעון סער, יחזור מיידית להאג. ראש ממשלת הולנד כבר בירך את איזנקוט והבטיח לעבוד איתו.",
+    "במקביל מתגבש ביקור בישראל של שרת החוץ של האיחוד האירופי קאיה קאלאס, כבר בשבוע הבא — מהלך שמבטל את מדיניות החרם של סער. ב־N12 מציינים שקאלאס נחשבת לאחד הקולות החריפים באיחוד כלפי ישראל.",
+    "בוושינגטון הודיע השגריר יחיאל לייטר, שמונה בידי נתניהו, על סיום תפקידו בשבועות הקרובים. לפי “הארץ”, בין המועמדים להחליפו טל בקר ואמיר אשל. בעולם מצפים לשינוי מדיניות מהיר, אך “תקופת החסד תהיה מינימלית”."
+   ],
+   "images": [
+    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/B1TuJ5YgQx/B1TuJ5YgQx_0_0_850_479_0_large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/09/HyFUwlweXe/HyFUwlweXe_0_0_850_199_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2021/09/23/Sy9tn2FXY/Sy9tn2FXY_0_0_200_200_0_medium.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2025/03/24/rJWQCHGJ61x/rJWQCHGJ61x_0_0_1280_853_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/11/11/SJDfZrGAMl/SJDfZrGAMl_0_0_899_1280_0_x-large.jpg"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bkfuityxqg"
+    },
+    {
+     "name": "N12",
+     "url": "https://www.mako.co.il/news-world/2026_q4/Article-191ea922cb562a1026.htm"
+    },
+    {
+     "name": "הארץ",
+     "url": "https://www.haaretz.co.il/news/politics/2026-12-11/ty-article/000001a2-6555-d619-adb3-7d5fb9ef0000"
+    }
+   ],
+   "time": "2026-12-11T15:50:00+00:00",
+   "readMin": 0.8
+  },
+  {
+   "id": "c43bc04c68",
+   "type": "article",
+   "category": "politics",
+   "headline": "ליברמן ביומו הראשון: חיל טילים, מעצרים מנהליים נגד פורעים יהודים וחוק גיוס",
+   "paragraphs": [
+    "שר הביטחון אביגדור ליברמן נפגש עם הרמטכ״ל אייל זמיר ועם פורום המטכ״ל והציג את סדר העדיפויות שלו: שיפור תנאי המשרתים וטיפול בפצועים, חוק גיוס שיעמוד במבחן בג״ץ, ותוכנית רב־שנתית לתקציב הביטחון.",
+    "הוא הודיע שיקדם הקמת חיל טילים לצד חיל האוויר ולא במקומו — רעיון שהעלה כבר ב־2018 והוקפא. בצה״ל יש מחלוקת אם זה מהלך נכון, ויש חשש מהעלות לאורך שנים.",
+    "צעד נוסף: החזרת צווי המעצר המנהליים נגד פורעים יהודים ביהודה ושומרון, שקודמו ישראל כ״ץ הפסיק להוציא. ליברמן הגדיר אותם “קומץ פורעים אנרכיסטים”. על עזה אמר שרק צה״ל יפרק את חמאס."
+   ],
+   "images": [
+    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/Hkw19qFxQx/Hkw19qFxQx_0_0_850_479_0_large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/09/HyFUwlweXe/HyFUwlweXe_0_0_850_199_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/picserver5/crop_images/2021/09/23/HJl86ht7Y/HJl86ht7Y_0_0_200_200_0_medium.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/HkK9YvYlml/HkK9YvYlml_0_0_1280_720_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/11/18/HkjOWvjAfl/HkjOWvjAfl_0_0_1601_901_0_x-large.jpg"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/h1q3uyfx7e"
+    },
+    {
+     "name": "N12",
+     "url": "https://www.mako.co.il/news-military/2026_q4/Article-1c96a57311562a1026.htm"
+    },
+    {
+     "name": "הארץ",
+     "url": "https://www.haaretz.co.il/news/politics/2026-12-11/ty-article/000001a2-64f4-d148-a9b7-e6feb0a80000"
+    }
+   ],
+   "time": "2026-12-11T16:48:00+00:00",
+   "readMin": 0.7
+  },
+  {
+   "id": "a37b9f7399",
+   "type": "article",
+   "category": "health",
+   "headline": "נפצעו קשה בצבא, עברו שיקום מפרך – והחליטו ללמוד רפואה",
+   "paragraphs": [
+    "יואב אנגל (22), סטודנט שנה ב׳ לרפואה באוניברסיטת תל־אביב, איבד את רגלו כתותחן בעזה ב־8 בדצמבר 2023. בחדר הדיסקציות עמד שעתיים על פרוטזה. “אני רואה בזה ספורט”, הוא אומר.",
+    "הוא אחד מכמה לוחמים שנפצעו אנושות ושבים עכשיו למסדרונות בתי החולים — בחלוק לבן, מהצד השני של המיטה. רוב מי שעברו טיפול נמרץ נשבעים לא לחזור לשם; הם בחרו בדיוק בזה.",
+    "אנגל גדל בבית רפואי: בנם של פרופ׳ ענת אנגל, מנהלת בית החולים וולפסון, ושל ד״ר איציק אנגל, מנהל היחידה לניתוחי עמוד שדרה במאיר. את ההכשרה האמיתית, כך הכתבה, קיבל בטיפול נמרץ."
+   ],
+   "images": [
+    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/Byg74yDHg7x/Byg74yDHg7x_0_0_1920_1080_0_large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/08/ByxmXa8He7e/ByxmXa8He7e_0_0_3000_2001_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/08/Hy2LLhSeXx/Hy2LLhSeXx_0_0_1329_2362_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/08/B1NDTUHgmg/B1NDTUHgmg_0_0_2000_3000_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/08/SJgBg1qBlXx/SJgBg1qBlXx_0_0_2000_1126_0_x-large.jpg"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/health/article/yokra14982260"
+    }
+   ],
+   "time": "2026-12-10T22:00:00+00:00",
+   "readMin": 0.7
+  },
+  {
+   "id": "0e8a32cb1e",
+   "type": "article",
+   "category": "economy",
+   "headline": "“לעשות כסף זה לא המטרה”: התוכנית של אסף רפפורט למקדונלד׳ס",
+   "paragraphs": [
+    "אסף רפפורט, מייסד Wiz שמכר אותה לגוגל ב־32 מיליארד דולר, מצטרף עם שותפיו לזיכיון מקדונלד׳ס בישראל. המהלך הפתיע את עולם ההייטק והמסעדנות, ומוכר כאנקדוטה: רפפורט ידוע באהבתו לג׳אנק פוד.",
+    "מקורבים לעסקה מבטלים את הפרשנות הרגשית: זו החלטה כלכלית מחושבת. הרשת, עם מאות סניפים ואלפי עובדים, התנהלה שנתיים בלי זכיין ונשארה רווחית — כך שאין צורך להזרים אליה כסף.",
+    "רפפורט והשותפים לא יהיו בניהול היומיומי, שיימסר למנהלים בשטח. את התרומה שלהם הם רואים בחזון ובכיוון אסטרטגי."
+   ],
+   "images": [
+    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/10/yk14986063/yk14986063_0_0_1087_612_0_large.jpg",
+    "https://ynet-pic1.yit.co.il/picserver5/crop_images/2022/03/08/ByzhPaV11c/ByzhPaV11c_647_341_572_572_0_medium.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/10/yk14986063/yk14986063_0_0_1087_800_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/10/rkJQGPOlQe/rkJQGPOlQe_0_0_3000_2685_0_xx-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/10/yk14984862/yk14984862_0_0_803_505_0_x-large.jpg"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/economy/article/yokra14971128"
+    }
+   ],
+   "time": "2026-12-11T05:11:28+00:00",
+   "readMin": 0.6
+  },
+  {
+   "id": "b291117c9c",
+   "type": "article",
+   "category": "ai",
+   "headline": "ג׳נסן הואנג שוב בקונגרס: תוכנית חדשה נגד הברחת שבבים לסין",
+   "paragraphs": [
+    "מנכ״ל אנבידיה העיד בפעם השלישית החודש, הפעם בדיון סגור בוועדת המודיעין של בית הנבחרים, בעקבות החשד ששבבי אנבידיה הוסטו לסין דרך חברת Megaspeed.",
+    "לפני הדיון הציג תוכנית: אנבידיה תספק לספקי ענן מערכות שלמות במקום רכיבים, תישאר הבעלים שלהן, תחייב חשיפת כל משתמשי הקצה ותבצע ביקורות פיזיות. “ספק ענן לא יכול למכור מחדש מערכות שאינן בבעלותו”, אמר.",
+    "חברי הקונגרס לא התרשמו: “אני לא יודע אם זו פעילות פלילית או רשלנות מדהימה”, אמר ח״כ פט פאלון. לפי ה־Wall Street Journal, החקירה מתרחבת לאופן שבו משרד המסחר מנהל את בקרות היצוא."
+   ],
+   "images": [
+    "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
+    "https://techcrunch.com/wp-content/uploads/2025/05/russell-e1755718978143.jpg?w=490",
+    "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?w=668",
+    "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=562",
+    "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308533876.jpeg?w=563"
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+    },
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+    }
+   ],
+   "time": "2026-12-11T15:59:27+00:00",
+   "readMin": 0.7
+  },
+  {
+   "id": "88819b7bf6",
+   "type": "article",
+   "category": "culture",
+   "headline": "“הרצח של ג׳ונבנה רמזי” בנטפליקס: סדרה שמתקשה להצדיק את קיומה",
+   "paragraphs": [
+    "מיני־סדרה בת שישה פרקים שעלתה השבוע חוזרת לאחד התיקים הלא־פתורים המפורסמים באמריקה — רצח הילדה בת השש מבולדר ב־1996 — בדיוק לקראת 30 שנה למקרה.",
+    "הסדרה נוצרה במקור ב־2024 עבור פרמאונט פלוס. אחרי המיזוג עם סקיידאנס ההנהלה החדשה ירדה ממנה, ונטפליקס קנתה אותה.",
+    "המבקר של ynet לא מתרשם: היא “בקושי מסמנת וי אחד” ברשימת מה שצופה מצפה מסדרת פשע אמיתי — מתח, זווית חדשה, פתרון. התיק, כזכור, עדיין לא נפתר."
+   ],
+   "images": [
+    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/26/HyRWpLSk7l/HyRWpLSk7l_427_96_1983_1117_0_large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/HJM2amYgQx/HJM2amYgQx_343_136_2290_1288_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/r1PKaXFl7x/r1PKaXFl7x_0_87_3000_1688_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/BJ11vtaXtgml/BJ11vtaXtgml_0_1_3000_1688_0_x-large.jpg"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/entertainment/article/syp5e7yxxl"
+    }
+   ],
+   "time": "2026-12-11T09:14:21+00:00",
+   "readMin": 0.6
+  },
+  {
+   "id": "8c9c4ced64",
+   "type": "article",
+   "category": "politics",
+   "headline": "מוצאי שבת בתל אביב: שתי הפגנות, ודאגה מגל הסתה ברשת",
+   "paragraphs": [
+    "המשטרה נערכת בכוחות גדולים לשתי הפגנות: תומכי הממשלה היוצאת ברחוב קפלן, בקריאת נתניהו “להציל את המדינה”, ועצרת “כן לשינוי – לא לשנאה” של משפחות נפגעי 7 באוקטובר בכיכר החטופים. חסימות כבישים החל מ־17:30.",
+    "מארגני העצרת בכיכר טוענים שהקריאה לקפלן נועדה לבזות אותם. ברקע, ב־N12 מתארים גל איומים והסתה ברשתות נגד איזנקוט וחברי הקואליציה, כולל קריאות לשחרור יגאל עמיר.",
+    "בדיקה של Fake Reporter מצאה קפיצה מ־299 ציוצים ביום בממוצע ל־2,320 ב־2 בדצמבר, כמעט פי שמונה, כשכ־40% מהם כוללים האשמות בבגידה."
+   ],
+   "images": [
+    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/S1Fz5otgQl/S1Fz5otgQl_0_0_850_479_0_large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/09/HyFUwlweXe/HyFUwlweXe_0_0_850_199_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/picserver5/crop_images/2021/09/23/ryii2atQY/ryii2atQY_0_0_200_200_0_medium.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/S1Fz5otgQl/S1Fz5otgQl_0_0_850_479_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/BJafhmFlme/BJafhmFlme_0_0_818_1024_0_x-large.jpg"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hyeyxdtxqx"
+    },
+    {
+     "name": "N12",
+     "url": "https://www.mako.co.il/news-politics/2026_q4/Article-7812e3cf7e462a1032.htm"
+    }
+   ],
+   "time": "2026-12-11T17:22:18+00:00",
+   "readMin": 0.7
+  },
+  {
+   "id": "583ff601fb",
+   "type": "article",
+   "category": "politics",
+   "headline": "קייב: פיצוץ מכונית תופת, ובמקביל — הכרזה על הפסקת אש בחגים",
+   "paragraphs": [
+    "בפיצוץ מכונית תופת במרכז קייב נהרגו ארבעה, בהם תת־אלוף סרהיי סירצ׳נקו, סגן מפקד פיקוד הצפון, ושני קצינים נוספים. התביעה האוקראינית סיווגה זאת כפיגוע טרור ופתחה בחקירה; באוקראינה מאשימים את רוסיה.",
+    "לפי “הארץ”, 25 בני אדם נהרגו בתקיפות רוסיות על שני אוטובוסים במחוז זפורז׳יה. זלנסקי כינה זאת “מעשה מטורף, פראי ומכוון”.",
+    "על רקע זה מסר טראמפ שסיכם עם פוטין על שתי הפסקות אש בנות שלושה ימים בתקופת החגים ובשנה החדשה."
+   ],
+   "images": [
+    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/ryM11DUcYgml/ryM11DUcYgml_0_131_1280_723_0_large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/ryM11DUcYgml/ryM11DUcYgml_0_131_1280_723_0_xx-large.jpg",
+    "https://img.haarets.co.il/bs/000001a2-65d5-d770-afb7-e5ff92b80000/ab/a4/7f1942e443c582c79d6adeb5fe99/456825.jpg?width=108&height=81"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rks3wyfgxx"
+    },
+    {
+     "name": "הארץ",
+     "url": "https://www.haaretz.co.il/news/world/europe/2026-12-11/ty-article/000001a2-6587-d148-a9b7-e79fec7f0000"
+    }
+   ],
+   "time": "2026-12-11T17:20:56+00:00",
+   "readMin": 0.6
+  },
+  {
+   "id": "75df74f726",
+   "type": "article",
+   "category": "leisure",
+   "headline": "הדצמבר הקר ביותר מאז 1994 – ועדיין לא נגמר",
+   "paragraphs": [
+    "עשרת הימים הראשונים של דצמבר היו הקרים ביותר לתקופה זו מאז 1994, לפי דו״ח של ד״ר עמוס פורת מהשירות המטאורולוגי.",
+    "בממוצע ירדו ברחבי הארץ כ־37.5% מכמות הגשם השנתית, לעומת פחות מ־25% בדרך כלל בשלב הזה. באשדוד כבר ירדו 342 מ״מ (81% מהכמות לחורף שלם), באשקלון 375 מ״מ (80%).",
+    "בתל אביב ירדה מחצית מהכמות הממוצעת לעונה. התחזית לסוף השבוע: התחממות קלה, אבל הגשם עוד לא נעלם."
+   ],
+   "images": [
+    "https://image-resizer-walla.walla.cloud/image/2026/12/1/images/1796206792509_walla-media-picture_4000x2668.webp?aspectRatio=16%3A9&width=1200&quality=75",
+    "https://image-resizer-walla.walla.cloud/image/2026/7/1/images/1782984505793_walla-media-picture_48x45.webp?aspectRatio=1%3A1&width=1920&quality=75",
+    "https://image-resizer-walla.walla.cloud/image/2026/7/1/images/1782984209166_walla-media-picture_48x45.webp?aspectRatio=1%3A1&width=1920&quality=75",
+    "https://image-resizer-walla.walla.cloud/image/2026/7/1/images/1782984287813_walla-media-picture_48x45.webp?aspectRatio=1%3A1&width=1920&quality=75",
+    "https://image-resizer-walla.walla.cloud/image/2026/7/1/images/1783431944500_walla-media-picture_128x129.webp?width=64&quality=75"
+   ],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/israel/383965571"
+    }
+   ],
+   "time": "2026-12-11T09:53:52+00:00",
+   "readMin": 0.6
+  },
+  {
+   "id": "ea88609bb1",
+   "type": "article",
+   "category": "ai",
+   "headline": "אחרי 14 שנה: מהנדס בכיר בגוגל מתפטר בגלל “הקצב הפזיז” של פיתוח AI",
+   "paragraphs": [
+    "ג׳ף קלינגנר, מהנדס בגוגל 14 שנה, התפטר בפומבי. לדבריו, החברה הפרה את ההבטחה שלא לפתח AI לנשק אוטונומי, והוא מודאג מ“הקצב הפזיז” של הפיתוח בגוגל ובמעבדות המובילות האחרות.",
+    "“כשמשתמשים ב־AI כדי לשפר AI, הדברים מתקדמים מהר ממה שאנחנו יכולים להתמודד”, כתב במכתב ההתפטרות. הוא מודאג גם מיכולת AI לאפשר יצירת מגפות מהונדסות.",
+    "הוא מצטרף לרשימה גדלה של עובדי מעבדות AI שעזבו השנה, בהם חוקר לשעבר של Anthropic שעזב בספטמבר ועוסק כיום בקידום רגולציה."
+   ],
+   "images": [
+    "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024",
+    "https://techcrunch.com/wp-content/uploads/2025/04/RebeccaBellan_default-large-1-e1787760589727.jpg?w=150"
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+    }
+   ],
+   "time": "2026-12-10T21:14:59+00:00",
+   "readMin": 0.7
+  },
+  {
+   "id": "39f808ef63",
+   "type": "article",
+   "category": "economy",
+   "headline": "סוף לחגיגת ה־Airbnb? המדינה בדרך להסדרת השכרת הדירות לטווח קצר",
+   "paragraphs": [
+    "ועדה בין־משרדית בראשות מנכ״ל משרד התיירות המליצה: כל דירה המושכרת לתיירים תירשם במרשם ארצי דיגיטלי, ומספר ימי ההשכרה ללא היתר תכנוני יוגבל בחקיקה.",
+    "רשויות מקומיות יוכלו לקבוע מכסות ולהגביל את הפעילות לאזורים מסוימים. מי שירצה להשכיר מעבר למכסה יקבל מסלול תכנוני מקל.",
+    "היקף הענף: כ־19 אלף נכסים, 2.8 מיליון לינות ופדיון של כ־1.75 מיליארד ש״ח בשנה — כ־15% מהתיירים הנכנסים וכ־6% מתיירי הפנים."
+   ],
+   "images": [
+    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/10/SJUVmrOe7e/SJUVmrOe7e_0_312_3000_1689_0_large.jpg",
+    "https://ynet-pic1.yit.co.il/picserver5/crop_images/2021/09/23/HJ3CMaY7K/HJ3CMaY7K_0_0_200_200_0_medium.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/02/17/rygAFauZ0011e/rygAFauZ0011e_0_0_2448_1587_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/10/Hkv2CVOlQe/Hkv2CVOlQe_0_0_1066_1599_0_x-large.jpg"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/economy/article/bkvfrndgqe"
+    }
+   ],
+   "time": "2026-12-10T15:25:24+00:00",
+   "readMin": 0.6
+  },
+  {
+   "id": "fbf9290ec8",
+   "type": "article",
+   "category": "culture",
+   "headline": "דון מקלין, מחבר “אמריקן פאי”, מת בגיל 81",
+   "paragraphs": [
+    "דון מקלין מת בגיל 81 מדום לב בפאלם ספרינגס, קליפורניה. בצער הגדול אישר מנהלו: “הוא היה גאון מוזיקלי, לסגנון שלו לא היה אח ורע”.",
+    "“American Pie” (1971, כמעט תשע דקות) נולד מזיכרון ילדות: ב־1959 למד כנער מחלק עיתונים על התרסקות המטוס שבו נהרג באדי הולי. “היום שבו המוזיקה מתה” הפך לשם האסון. השיר הגיע למקום הראשון ב־Billboard.",
+    "גם אחרי יותר מחצי מאה הוא חי: חצה מיליארד השמעות בספוטיפיי ושימש בטיקטוק לטרנד פרידה מילדות. להיט נוסף, Vincent, נכתב על ואן גוך."
+   ],
+   "images": [
+    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/10/B1IG3qug7g/B1IG3qug7g_0_86_2934_1652_0_large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2018/03/27/8432971/8432971_0_151_5100_2869_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/10/B1IG3qug7g/B1IG3qug7g_0_68_2934_1651_0_x-large.jpg"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/entertainment/article/rye66y00gmx"
+    }
+   ],
+   "time": "2026-12-10T21:31:04+00:00",
+   "readMin": 0.7
+  },
+  {
+   "id": "e2c09e8154",
+   "type": "article",
+   "category": "politics",
+   "headline": "“לא מגיע עם D9, כן עם טרקטור”: סדר היום של שר המשפטים החדש",
+   "paragraphs": [
+    "עודד פורר (ישראל ביתנו) נכנס למשרד המשפטים במקום יריב לוין, ובמערכת המשפט מדווחים על אנחת רווחה אחרי ארבע שנים של עימות. הבוקר שוחח עם נשיא העליון יצחק עמית והשניים הביעו רצון בקשרי עבודה שוטפים.",
+    "אם הממשלה תמלא את ימיה, ייקח חלק מרכזי במינוי ארבעה שופטי עליון שחסרים כבר עכשיו, בבחירת יועץ משפטי לממשלה במקום גלי בהרב־מיארה ובמחליף לפרקליט המדינה.",
+    "לפי ynet הוא רפורמטור מטבעו: יעדיף לשפר את השירות המשפטי לאזרח, ובין יעדיו בתי משפט ייעודיים לפשיעה חמורה ושימוש ברוגלות. מקורביו: “הוא לא מגיע עם D9, אבל כן עם טרקטור”."
+   ],
+   "images": [
+    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/07/H1Q4dZ8h00zx/H1Q4dZ8h00zx_366_0_1830_1031_0_large.jpg",
+    "https://ynet-pic1.yit.co.il/picserver5/crop_images/2021/07/29/ByVqeWeJK/ByVqeWeJK_0_0_200_200_0_medium.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/09/07/H1Q4dZ8h00zx/H1Q4dZ8h00zx_0_0_2560_1441_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/BJm7VVtlXg/BJm7VVtlXg_0_0_850_479_0_x-large.jpg"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hjjyjxkexg"
+    }
+   ],
+   "time": "2026-12-11T10:29:27+00:00",
+   "readMin": 0.7
+  },
+  {
+   "id": "1be9414ccd",
+   "type": "article",
+   "category": "health",
+   "headline": "“אתם לא יודעים מה אתם בולעים”: טרנד תוספי האיברים הפנימיים",
+   "paragraphs": [
+    "בארה״ב צובר תאוצה טרנד של כמוסות מאיברים פנימיים טחונים — כבד, כליות, לב, אשכים ועוד — עם הבטחות לאנרגיה, חיסון חזק, עור נקי, הורמונים מאוזנים ואפילו חשק מיני.",
+    "יש בזה גרעין אמת: כבד בקר עשיר מאוד בוויטמינים — פי 23 יותר B12 ופי 26 יותר פולאט מבשר טחון, לפי מאגר משרד הבריאות.",
+    "אבל באותו כבד כמעט פי חמישה כולסטרול ופי 157 נחושת. לפי הכתבה, ההבטחות של המשווקים מגיעות עם “עוד יותר סימני שאלה”."
+   ],
+   "images": [
+    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/r149iXteXx/r149iXteXx_0_91_1000_563_0_large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/06/23/SkK8hJuMzg/SkK8hJuMzg_1_63_1000_567_0_xx-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/S1l45s7Kx7l/S1l45s7Kx7l_0_91_1000_563_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/11/29/Sy10DtKk7l/Sy10DtKk7l_92_192_828_1103_0_medium.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/01/B1rLMn2kmx/B1rLMn2kmx_0_27_1000_563_0_x-large.jpg"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/health/article/bkb5bo2jme"
+    }
+   ],
+   "time": "2026-12-11T04:00:00+00:00",
+   "readMin": 0.6
+  },
+  {
+   "id": "0997976824",
+   "type": "article",
+   "category": "ai",
+   "headline": "מוזילה מצאה 146 באגים בפיירפוקס בשלושה שבועות עם GPT‑6 Cyber",
+   "paragraphs": [
+    "מוזילה בנתה תהליך עבודה סוכני (agentic) סביב GPT‑6 Cyber שמצא 146 באגים בקוד הנוכחי של פיירפוקס בתוך כשלושה שבועות, 17 מהם בחומרה גבוהה — בדפדפן שהצוות מקשיח כבר עשרות שנים.",
+    "המודל סרק קוד, חשדות נבדקו בכלי ה־fuzzing הקיימים של מוזילה, והתהליך הפיק מקרי בדיקה הניתנים לשחזור ותיקונים מוצעים. מעטפת הפייתון הדקה סביב Codex SDK מנהלת את התזמור.",
+    "כל ממצא מאומת עובר סקירה של מהנדסים בני אנוש לפני מיזוג לקוד. שימו לב: הפרסום מגיע מ־OpenAI עצמה."
+   ],
+   "images": [
+    "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
+    "https://images.ctfassets.net/kftzwdyauwt9/5q4VOt40pfrhHPZH1rJqGD/6aeaf059327df5697f8c0118b2256412/Intuit-NightFalcon-art-card.png?w=3840&q=90&fm=webp",
+    "https://images.ctfassets.net/kftzwdyauwt9/17XC18jG1Vt9dEIify6yzP/6a655e923838191e798befc500b97b97/GoDaddy-Art-Card-1080x1080.png?w=3840&q=90&fm=webp",
+    "https://images.ctfassets.net/kftzwdyauwt9/7mfDJaGQCldY0Jgf79EXQK/7b6185f4288b3428e6540950c59f1857/ifood-customer-story-card.png?w=3840&q=90&fm=webp"
+   ],
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+    }
+   ],
+   "time": "2026-12-11T00:00:00+00:00",
+   "readMin": 0.6
+  },
+  {
+   "id": "197d227669",
+   "type": "article",
+   "category": "leisure",
+   "headline": "יום גשום בנתניה: קפה ורוד, גלריה על הצוק וכפר עם צ׳אי חם",
+   "paragraphs": [
+    "כתבת גלובס יצאה לתפור יום בנתניה בעיצומה של הסערה. בית הקפה Yam Yam בחוף פולג היה סגור בגלל מזג האוויר, אז עברה לקפה Jorno עם כיסאות ורודים, ויטרינת מאפים ופסל לב מתכת על הטיילת.",
+    "אחר כך: “גלריה על הצוק”, הגלריה העירונית על מצוק הכורכר. שתי תערוכות — “המבט והכתם הריק” של 15 תלמידי הצייר אלי שמיר, ו“משקל האדמה”, תערוכת היחיד של שמיר.",
+    "סוף היום: כפר עם צ׳אי חם, טראפלס שוקולד ומסאז׳, שהכותבת מכנה “הכפר שהביא את קופנגן לנתניה”. הפרטים בכתבה המלאה."
+   ],
+   "images": [
+    "https://res.cloudinary.com/globes/image/upload/t_800X392/v1796828734/%D7%90%D7%95%D7%9B%D7%9C_01_-_%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_d8lrac.jpg",
+    "https://res.cloudinary.com/globes/image/upload/v1642335568/Digital/article/typewriter-2_xv4zrr.png",
+    "https://res.cloudinary.com/globes/image/upload/t_550X400/v1796828491/27a37d4e-d238-47fb-9d69-b3e368e90c20_dzobxj.jpg",
+    "https://res.cloudinary.com/globes/image/upload/t_550X400/v1796828415/%D7%90%D7%95%D7%9B%D7%9C_03_bzbqdf.jpg",
+    "https://res.cloudinary.com/globes/image/upload/t_200X210/v1772016317/one%20time%20use%20only/NRF_7089_l3ubon.jpg"
+   ],
+   "sources": [
+    {
+     "name": "גלובס",
+     "url": "https://www.globes.co.il/news/article.aspx?did=1001566802#utm_source=RSS"
+    }
+   ],
+   "time": "2026-12-11T13:56:00+00:00",
+   "readMin": 0.7
+  },
+  {
+   "id": "61a08cdba4",
+   "type": "article",
+   "category": "economy",
+   "headline": "בזק מתקרבת למהלך היסטורי: צ׳ק של 1.2 מיליארד ש״ח",
+   "paragraphs": [
+    "ועדה של משרד התקשורת ממליצה לבטל את ההפרדה המבנית בין בזק ל־yes — מהלך שבבזק מייחלים לו שנים. המניה זינקה ביותר מ־6% בבורסה.",
+    "המהלך יאפשר לבזק ליהנות מנכס מס של כ־1.2 מיליארד ש״ח, הנובע מהפסדים צבורים של yes, לצד התייעלות תפעולית והגדלת הכנסות.",
+    "ההפרדה הוטלה בגלל מעמדה הדומיננטי של בזק. המתווה כולל חברה בת שאליה יועברו התשתיות, ומיזוג yes לתוך בזק, בכפוף לתנאים."
+   ],
+   "images": [
+    "https://res.cloudinary.com/globes/image/upload/t_800X392/v1719408182/direct/%D7%A6%D7%99%D7%9C%D7%95%D7%9D_%D7%97%D7%9F_%D7%9B%D7%9C%D7%99%D7%A4%D7%94_%D7%9C%D7%95%D7%99_%D7%A6%D7%99%D7%9C%D7%95%D7%9E%D7%99_%D7%90%D7%95%D7%95%D7%99%D7%A8_wuamea.jpg",
+    "https://res.cloudinary.com/globes/image/upload/v1642335568/Digital/article/typewriter-2_xv4zrr.png",
+    "https://res.cloudinary.com/globes/image/upload/t_200X210/v1619516374/direct/5502_uxzmz1.jpg",
+    "https://res.cloudinary.com/globes/image/upload/t_200X210/v1605537990/COT_Pic/%D7%94%D7%A7%D7%A0%D7%99%D7%95%D7%9F_%D7%94%D7%92%D7%93%D7%95%D7%9C_%D7%A4%D7%AA%D7%97_%D7%AA%D7%A7%D7%95%D7%94_-_%D7%A1%D7%99%D7%95%D7%9F_%D7%A4%D7%A8%D7%92_su23qn.jpg",
+    "https://res.cloudinary.com/globes/image/upload/t_200X210/v1785421280/400_oln4gr.jpg"
+   ],
+   "sources": [
+    {
+     "name": "גלובס",
+     "url": "https://www.globes.co.il/news/article.aspx?did=1001567142#utm_source=RSS"
+    }
+   ],
+   "time": "2026-12-11T10:22:00+00:00",
+   "readMin": 0.6
+  },
+  {
+   "id": "dffd2147f9",
+   "type": "article",
+   "category": "culture",
+   "headline": "המחיר הנפשי של משפיעניות הרשת",
+   "paragraphs": [
+    "דניאל עמית וליאור מארס הצהירו לאחרונה על פסק זמן בעקבות קשיים נפשיים, ו־ynet בוחן מה עובר על מי שחיות מול עוקבים בלי הפסקה.",
+    "יובל כספית (154 אלף עוקבים) מספרת איך בבוקר שאחרי חתונתה גילתה ב״פור יו״ ריל אחרי ריל על החתונה: פרודיות, עמודי בידור ותגובות פוגעניות על השמלה, הטקס והמוזיקה.",
+    "היא סגרה את הטלפון ואמרה “נטפל בזה מחר”, ניסתה להרחיק את זה מבעלה — ועוד באותו בוקר החליפה את השמלה הלבנה בשכפ״ץ ועברה למוד של ניהול משברים. ולא בפעם הראשונה."
+   ],
+   "images": [
+    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/rk00sDoSl7e/rk00sDoSl7e_0_0_1920_1080_0_large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/08/HJnSLjBlmx/HJnSLjBlmx_0_0_1187_1524_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/08/BJ4hr8iHg7l/BJ4hr8iHg7l_0_0_499_605_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/08/S1MnSLoHeQx/S1MnSLoHeQx_0_591_2250_1688_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/08/HJg3SUoHeQl/HJg3SUoHeQl_3_132_736_1285_0_x-large.jpg"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/entertainment/article/yokra14983551"
+    }
+   ],
+   "time": "2026-12-10T22:00:00+00:00",
+   "readMin": 0.6
+  },
+  {
+   "id": "821f6ba611",
+   "type": "article",
+   "category": "ai",
+   "headline": "וורן מכוונת ל־AI: אחריות פלילית למנהלים, ו“הלאמה רכה” על השולחן",
+   "paragraphs": [
+    "אליזבת וורן, שתעמוד בראש ועדת הבנקאות של הסנאט כשהדמוקרטים יהיו הרוב ב־3 בינואר, אמרה שתפעל לרסן AI — כולל אחריות פלילית: “גם מאסר, אם מישהו נפגע”.",
+    "היא דורשת רגולטור חדש ל־AI, איסור על מודלים משפרי־עצמם וחסימת מודלים שלא עומדים בתקני בטיחות. את קריאות הרגולציה של מנהלי הטכנולוגיה היא מגדירה “בעלות אמינות נמוכה”.",
+    "בנפרד, לפי Axios, בממשל ובחברות המובילות בוחנים “הלאמה רכה”: סיווג מחקר או אישור פדרלי לפני פריסת מודלים מתקדמים. הבעיה: רבים מהחוקרים אינם אזרחי ארה״ב ולא יוכלו לקבל סיווג ביטחוני."
+   ],
+   "images": [
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307446050.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/Lauren_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C0.0075757575757578%2C100%2C99.984848484848&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/xtra-muse-2-pro.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2268143806.jpg?quality=90&strip=all&crop=0%2C0.0062492188476426%2C100%2C99.987501562305&w=2400"
+   ],
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+    }
+   ],
+   "time": "2026-12-11T16:05:06+00:00",
+   "readMin": 0.7
+  },
+  {
+   "id": "4a9c4d600f",
+   "type": "podcast",
+   "category": "podcasts",
+   "headline": "אסטרטגיה עם גפן: זה הגיע. מה עכשיו?",
+   "paragraphs": [
+    "הסופר־אינטליגנציה כבר כאן, והשאלה למה עדיין לא נהנים ממנה ואיך הפכנו בעצמנו לצוואר הבקבוק. בפרק קצר ואישי: איך חברות עוקפות את עצמן באמצעות תאום דיגיטלי, ומה כל אחד צריך לעשות עכשיו עם הכסף, הקריירה והילדים."
+   ],
+   "images": [
+    "https://is1-ssl.mzstatic.com/image/thumb/Podcasts127/v4/24/51/5f/24515f89-56f0-7fb6-a46c-122ea55c36e7/mza_1936038069237247186.jpg/600x600bb.jpg"
+   ],
+   "sources": [
+    {
+     "name": "חצי שעה של השראה עם ערן גפן",
+     "url": "https://soundcloud.com/user-459490827/dhl0dnkuaiai"
+    }
+   ],
+   "time": "2026-11-30T05:16:38+00:00",
+   "readMin": 0.3,
+   "duration": "23 דק׳",
+   "show": "חצי שעה של השראה עם ערן גפן",
+   "audio": "https://feeds.soundcloud.com/stream/2446988754-user-459490827-dhl0dnkuaiai.mp3"
+  }
+ ]
+}
