@@ -1,9 +1,9 @@
 {
  "edition": {
-  "id": "2026-12-11-evening",
-  "label": "עדכון ערב",
-  "next": "07:00 מחר",
-  "generated": "2026-12-11T21:19:34.857461+00:00"
+  "id": "2026-12-12-morning",
+  "label": "עדכון בוקר",
+  "next": "13:00",
+  "generated": "2026-12-12T08:12:33.340965+00:00"
  },
  "categories": {
   "current": {
@@ -49,903 +49,945 @@
  },
  "items": [
   {
-   "id": "c4a4aa2a37",
+   "id": "01776decc2",
    "type": "article",
    "category": "politics",
-   "headline": "היום הראשון של איזנקוט: חפיפה עם נתניהו, ישיבת ממשלה ראשונה ושיחה מטראמפ",
+   "headline": "איזנקוט נפגש עם ראשי השב״כ והמוסד: “ייבדקו במבחן המעשה”",
    "paragraphs": [
-    "גדי איזנקוט נכנס לתפקיד אחרי שהכנסת הביעה אמון בממשלה ה־38 ברוב של 58 מול 50. בצהריים נפגש בירושלים עם נתניהו לפגישת חפיפה שנמשכה כשעתיים, בלי טקס חילופים רשמי.",
-    "לפי הדיווחים, נתניהו המליץ לא לסגת מקווי הביטחון בלבנון, סוריה ועזה ולפעול בתקיפות מול איראן, והבטיח לתמוך באיזנקוט אם יחליט לפעול שם. במקביל הודיע שיהיה “אופוזיציה נחושה”.",
-    "בישיבת הממשלה הראשונה אמר איזנקוט שיעשה הכול “עבור מי שבחר בנו ומי שלא”, והממשלה אישרה את הרכב הקבינט המדיני־ביטחוני בן שמונה השרים. בשיחת ברכה הזמין אותו טראמפ לבית הלבן."
+    "ראש הממשלה גדי איזנקוט נפגש ביום שישי לראשונה מאז כניסתו לתפקיד עם ראש השב״כ דוד זיני וראש המוסד רומן גופמן, בפגישות נפרדות. לפי ynet, השיחות היו מקצועיות ולא עסקו בעניינים פרסונליים.",
+    "שני הבכירים מונו בידי נתניהו, ובמערכת הפוליטית עלתה האפשרות שיפוטרו. לפי ynet, איזנקוט מתכוון להישאר בקו שהוביל בקמפיין: הם ייבחנו במבחן המעשה, ואין כרגע החלטה להזיז אותם. “הארץ” מצטט מקורות לפיהם לא עלתה דרישה שיתפטרו.",
+    "בהודעה שפרסם כתב איזנקוט כי “המבחן היחיד” לכל משרת ציבור הוא נאמנותו לממלכה ולאינטרס הלאומי. לפי ynet הוא מתכוון להחליף את ראש המל״ל ואת המזכיר הצבאי של ראש הממשלה, שמונו בידי נתניהו."
    ],
    "images": [
-    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/BJ007hwFxme/BJ007hwFxme_0_0_850_479_0_large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/09/HyFUwlweXe/HyFUwlweXe_0_0_850_199_0_x-large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/BJ007hwFxme/BJ007hwFxme_0_0_850_479_0_x-large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/11/09/rkzq5yk0Ge/rkzq5yk0Ge_0_0_1740_991_0_x-large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/02/ryFAelCkXl/ryFAelCkXl_0_0_1088_598_0_x-large.jpg"
-   ],
-   "sources": [
-    {
-     "name": "ynet",
-     "url": "https://www.ynet.co.il/news/article/rkojivtgqg"
-    },
-    {
-     "name": "וואלה",
-     "url": "https://www.walla.co.il/news/israel/383965536"
-    },
-    {
-     "name": "הארץ",
-     "url": "https://www.haaretz.co.il/news/politi/2026-12-11/ty-article/.premium/000001a2-6356-ddd5-afe6-7bd69d800000"
-    }
-   ],
-   "time": "2026-12-11T12:19:10+00:00",
-   "readMin": 0.7
-  },
-  {
-   "id": "6765e343e6",
-   "type": "article",
-   "category": "politics",
-   "headline": "מהפך במשרד החוץ: לפיד מחזיר שגריר להולנד, קאלאס בדרך לישראל – ולייטר מתפטר בוושינגטון",
-   "paragraphs": [
-    "שר החוץ יאיר לפיד הודיע שהשגריר בהולנד, צבי ופני, שהוחזר ארצה לפני כחודש בהחלטת קודמו גדעון סער, יחזור מיידית להאג. ראש ממשלת הולנד כבר בירך את איזנקוט והבטיח לעבוד איתו.",
-    "במקביל מתגבש ביקור בישראל של שרת החוץ של האיחוד האירופי קאיה קאלאס, כבר בשבוע הבא — מהלך שמבטל את מדיניות החרם של סער. ב־N12 מציינים שקאלאס נחשבת לאחד הקולות החריפים באיחוד כלפי ישראל.",
-    "בוושינגטון הודיע השגריר יחיאל לייטר, שמונה בידי נתניהו, על סיום תפקידו בשבועות הקרובים. לפי “הארץ”, בין המועמדים להחליפו טל בקר ואמיר אשל. בעולם מצפים לשינוי מדיניות מהיר, אך “תקופת החסד תהיה מינימלית”."
-   ],
-   "images": [
-    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/B1TuJ5YgQx/B1TuJ5YgQx_0_0_850_479_0_large.jpg",
+    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/Bk7W1pYeQl/Bk7W1pYeQl_0_0_850_479_0_large.jpg",
     "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/09/HyFUwlweXe/HyFUwlweXe_0_0_850_199_0_x-large.jpg",
     "https://ynet-pic1.yit.co.il/picserver6/crop_images/2021/09/23/Sy9tn2FXY/Sy9tn2FXY_0_0_200_200_0_medium.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2025/03/24/rJWQCHGJ61x/rJWQCHGJ61x_0_0_1280_853_0_x-large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/11/11/SJDfZrGAMl/SJDfZrGAMl_0_0_899_1280_0_x-large.jpg"
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/Bk7W1pYeQl/Bk7W1pYeQl_0_0_850_479_0_x-large.jpg",
+    "https://img.haarets.co.il/bs/000001a2-666b-d619-adb3-7f7b80a40001/0a/00/7441dc7e430c89c1b624a05757c1/689423.jpg?width=108&height=81"
    ],
    "sources": [
     {
      "name": "ynet",
-     "url": "https://www.ynet.co.il/news/article/bkfuityxqg"
-    },
-    {
-     "name": "N12",
-     "url": "https://www.mako.co.il/news-world/2026_q4/Article-191ea922cb562a1026.htm"
+     "url": "https://www.ynet.co.il/news/article/rkemphtxqx"
     },
     {
      "name": "הארץ",
-     "url": "https://www.haaretz.co.il/news/politics/2026-12-11/ty-article/000001a2-6555-d619-adb3-7d5fb9ef0000"
+     "url": "https://www.haaretz.co.il/news/politics/2026-12-11/ty-article/.premium/000001a2-666a-d148-a9b7-e6fad9a80000"
     }
    ],
-   "time": "2026-12-11T15:03:34+00:00",
+   "time": "2026-12-11T18:47:06+00:00",
    "readMin": 0.8
   },
   {
-   "id": "c43bc04c68",
+   "id": "e5dfbd0fb7",
    "type": "article",
-   "category": "politics",
-   "headline": "ליברמן ביומו הראשון: חיל טילים, מעצרים מנהליים נגד פורעים יהודים וחוק גיוס",
+   "category": "ai",
+   "headline": "OpenAI משיקה את GPT-6.3 Astra: מודל שמבין וידאו ואודיו ישירות",
    "paragraphs": [
-    "שר הביטחון אביגדור ליברמן נפגש עם הרמטכ״ל אייל זמיר ועם פורום המטכ״ל והציג את סדר העדיפויות שלו: שיפור תנאי המשרתים וטיפול בפצועים, חוק גיוס שיעמוד במבחן בג״ץ, ותוכנית רב־שנתית לתקציב הביטחון.",
-    "הוא הודיע שיקדם הקמת חיל טילים לצד חיל האוויר ולא במקומו — רעיון שהעלה כבר ב־2018 והוקפא. בצה״ל יש מחלוקת אם זה מהלך נכון, ויש חשש מהעלות לאורך שנים.",
-    "צעד נוסף: החזרת צווי המעצר המנהליים נגד פורעים יהודים ביהודה ושומרון, שקודמו ישראל כ״ץ הפסיק להוציא. ליברמן הגדיר אותם “קומץ פורעים אנרכיסטים”. על עזה אמר שרק צה״ל יפרק את חמאס."
+    "OpenAI מפיצה את GPT-6.3 Astra, מודל הדגל החדש שלה, שלדבריה מסוגל לראשונה לקלוט אודיו ווידאו באופן ישיר, בלי לפרק אותם קודם לתמונות סטילס ולתמלולי טקסט.",
+    "לפי OpenAI, המודל קולט שינויים בטון הדיבור ומבין איך הצלילים מתיישבים עם התנועה, וגם צורך פחות טוקנים בניתוח וידאו, כך שהוא מהיר וזול יותר. החברה מציגה שיפורים בקוד, בדוגמנות תלת־ממד ובהנדסה.",
+    "לפי הנתונים של OpenAI עצמה, המודל עוקף את Gemini 4 Neon ואת Claude Fable 5.2 במבחן Terminal-Bench 4.1, בעלות נמוכה יותר למשימה. החברה גם מגדילה פי שלושה את השימוש למשתמשי ChatGPT Plus, Pro ו־Business."
    ],
    "images": [
-    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/Hkw19qFxQx/Hkw19qFxQx_0_0_850_479_0_large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/09/HyFUwlweXe/HyFUwlweXe_0_0_850_199_0_x-large.jpg",
-    "https://ynet-pic1.yit.co.il/picserver5/crop_images/2021/09/23/HJl86ht7Y/HJl86ht7Y_0_0_200_200_0_medium.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/HkK9YvYlml/HkK9YvYlml_0_0_1280_720_0_x-large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/11/18/HkjOWvjAfl/HkjOWvjAfl_0_0_1601_901_0_x-large.jpg"
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0%2C3.9869775787268%2C100%2C92.026044842546&w=1200",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/author_profile_images/195810/EMMA_ROTH.0.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/Light-Phone-III-hero.jpg?quality=90&strip=all&crop=0.19488428745432%2C0%2C99.610231425091%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307446050.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04428_processed.jpg?quality=90&strip=all&crop=0.012500000000003%2C0%2C99.975%2C100&w=2400"
+   ],
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    },
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    }
+   ],
+   "time": "2026-12-11T21:05:42+00:00",
+   "readMin": 0.7
+  },
+  {
+   "id": "daa9276354",
+   "type": "article",
+   "category": "current",
+   "headline": "פיצוץ אדיר במפעל חומרי נפץ ליד בלגרד: מאות פצועים, חשש להרוגים",
+   "paragraphs": [
+    "פיצוץ עז זעזע לפנות בוקר (שבת) את העיירה באריץ׳ בפרוור דרום־מערב של בירת סרביה, במפעל “פרבה איסקרה” שמייצר חומרי נפץ. הפיצוץ נשמע במרחק קילומטרים ותועדו בעקבותיו רעידות אדמה קלות, בעוצמה של עד 2.8.",
+    "בדיווחים הראשונים דובר על כ־300 פצועים ובהמשך על כ־700, בהם לפחות 20 ילדים, וחלקם במצב קשה. ברשויות הביעו חשש להרוגים, אך מספרם לא פורסם. האש התפשטה למפעל סמוך, לחניון משאיות ולבתי מגורים.",
+    "הרשויות הורו על פינוי העיירה כולה מחשש לפיצוצי משנה, ותושבי האזור הורו להישאר בבתים הרחק מחלונות. מה גרם לפיצוץ עדיין לא נמסר; גורם בכיר ציין שהוא אירע במתקן ייבוש של חומרי נפץ."
+   ],
+   "images": [
+    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/12/HJP4oD9eXl/HJP4oD9eXl_0_0_1280_720_0_large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/12/BkFee009gQl/BkFee009gQl_0_0_3000_2000_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/12/HkAAGucxQe/HkAAGucxQe_0_0_3000_2000_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/12/rkQ1lO5gmg/rkQ1lO5gmg_0_0_3000_2000_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/12/rkUfJ009eXe/rkUfJ009eXe_0_0_3000_2000_0_x-large.jpg"
    ],
    "sources": [
     {
      "name": "ynet",
-     "url": "https://www.ynet.co.il/news/article/h1q3uyfx7e"
+     "url": "https://www.ynet.co.il/news/article/bjhodpce7g"
     },
     {
      "name": "N12",
-     "url": "https://www.mako.co.il/news-military/2026_q4/Article-1c96a57311562a1026.htm"
+     "url": "https://www.mako.co.il/news-world/2026_q4/Article-4353fc6cec862a1032.htm"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1397799"
+    }
+   ],
+   "time": "2026-12-12T07:06:04+00:00",
+   "readMin": 0.8
+  },
+  {
+   "id": "4254ec5007",
+   "type": "article",
+   "category": "politics",
+   "headline": "טראמפ מתנה את הסכם הגרעין האזרחי עם סעודיה בנורמליזציה עם ישראל",
+   "paragraphs": [
+    "יומיים לפני כניסתו לתוקף של הסכם הגרעין האזרחי עם סעודיה, טראמפ דבק בדרישתו שריאד תצטרף להסכמי אברהם, כך דיווח ה״וול סטריט ג׳ורנל״ בשם בכיר אמריקני. לדבריו, חילופי האיגרות שמסיימים את ההסכם “לא יתבצעו עד שסעודיה תעמוד בתנאי”.",
+    "סעודיה מצידה מתנה את הצטרפותה ב“סלילת דרך ברורה” להקמת מדינה פלסטינית. לפי הדיווח, בריאד לא ראו בנתניהו שותף רציני לשלום, ויש מי שמעריכים שבוושינגטון סבורים שהממשלה החדשה בישראל תגמיש את הסעודים.",
+    "מומחה אמריקני לשעבר העריך שהממשל יאפשר לתנאי “להישכח בשקט” או יסתפק בהצהרת נכונות סעודית. לפני שלושה ימים דחה הסנאט על חודו של קול ניסיון של הדמוקרטים לבלום את ההסכם. בסעודיה לא הגיבו."
+   ],
+   "images": [
+    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/07/22/HyRL5vAEfl/HyRL5vAEfl_0_0_850_479_0_large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/07/22/HyRL5vAEfl/HyRL5vAEfl_0_0_850_479_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/rJWUP11hdlQl/rJWUP11hdlQl_0_34_1280_721_0_x-large.jpg",
+    "https://img.haarets.co.il/bs/000001a2-6850-d4c5-a9aa-ea73123a0000/38/c8/e01e3c184e438fb482137ca96189/388605.jpg?width=108&height=81",
+    "https://www.ynet.co.il/images/big_defual_image_1024_new.png"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bj11kruqxmg"
     },
     {
      "name": "הארץ",
-     "url": "https://www.haaretz.co.il/news/politics/2026-12-11/ty-article/000001a2-64f4-d148-a9b7-e6feb0a80000"
+     "url": "https://www.haaretz.co.il/news/world/middle-east/2026-12-12/ty-article/.premium/000001a2-684a-d6f3-aff7-7eefa7ab0000"
     }
    ],
-   "time": "2026-12-11T15:46:32+00:00",
+   "time": "2026-12-12T06:28:34+00:00",
+   "readMin": 0.8
+  },
+  {
+   "id": "b7a9868669",
+   "type": "article",
+   "category": "economy",
+   "headline": "חברת התרופות הישראלית שגדלה בשקט למעל מיליארד דולר בשנה",
+   "paragraphs": [
+    "מדיסון פארמה, שנוסדה ב־1996 והחלה כנציגות ישראלית של חברות ביוטק כמו ביוג׳ן, פועלת היום ב־60 מדינות. לפי “גלובס”, הכנסותיה השנתיות עוברות את מיליארד הדולר, ולרוב השנים פעלה הרחק מאור הזרקורים.",
+    "עסקה גדולה שחתמה השבוע, למסחור תרופה למחלת לב גנטית, אילצה אותה לחשוף את היקף הפעילות. מייסד החברה ויו״ר הפעיל מאיר יעקבסון, דור שלישי למשפחה שעוסקת בשיווק תרופות מ־1937, נמנע שנים מראיונות והסכים לדבר עם “גלובס” על רקע העסקה.",
+    "החברה, שמנוהלת בידי המנכ״ל גיל גורפינקל, היא פלטפורמה למסחור והפצה של תרופות. הסיפור מדגים חברה ישראלית שצמחה הרבה מעבר למה שהשוק העריך, לפי הכתבה."
+   ],
+   "images": [
+    "https://res.cloudinary.com/globes/image/upload/v1642335568/Digital/article/typewriter-2_xv4zrr.png",
+    "https://res.cloudinary.com/globes/image/upload/t_200X210/v1727612754/COT_Pic/866_z7loe0_kmxgrj.jpg",
+    "https://res.cloudinary.com/globes/image/upload/t_200X210/v1772016317/one%20time%20use%20only/NRF_7089_l3ubon.jpg",
+    "https://res.cloudinary.com/globes/image/upload/t_200X210/v1796918995/400_ggsjhc.jpg",
+    "https://res.cloudinary.com/globes/image/upload/t_200X210/v1605537990/COT_Pic/%D7%94%D7%A7%D7%A0%D7%99%D7%95%D7%9F_%D7%94%D7%92%D7%93%D7%95%D7%9C_%D7%A4%D7%AA%D7%97_%D7%AA%D7%A7%D7%95%D7%94_-_%D7%A1%D7%99%D7%95%D7%9F_%D7%A4%D7%A8%D7%92_su23qn.jpg"
+   ],
+   "sources": [
+    {
+     "name": "גלובס",
+     "url": "https://www.globes.co.il/news/article.aspx?did=1001567080#utm_source=RSS"
+    }
+   ],
+   "time": "2026-12-11T09:54:00+00:00",
    "readMin": 0.7
   },
   {
-   "id": "85324037b1",
+   "id": "97396ad057",
+   "type": "article",
+   "category": "culture",
+   "headline": "סיינפלד ולארי דייוויד חוזרים: שחזור פגישת הפיץ׳ מ־1989",
+   "paragraphs": [
+    "בחגיגות 100 השנים של NBC שחזרו ג׳רי סיינפלד ולארי דייוויד את פגישת הפיץ׳ המקורית של “סיינפלד” מ־1989, כולל פאות מפוקפקות והרעיון שנשמע אז כמעט בלתי אפשרי: סדרה על כלום.",
+    "במערכון, כששואלים על העלילה, משיב סיינפלד: “אין עלילה. מה עשית אתמול?”. השניים מדגימים את הנושאים שהפכו לחומר הקלאסי של הסדרה, בהם תספורות, מקלחות, מרקים וז׳קטים.",
+    "דייוויד לא הסתפק בנוסטלגיה, וניצל את ההזדמנות להציג לאנשי הרשת גם רעיון לסדרה נוספת. ynet מדגיש שהפעם לא היה צורך לשכנע איש לתת להם צ׳אנס."
+   ],
+   "images": [
+    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/Hk5MLSYeml/Hk5MLSYeml_0_99_1216_685_0_large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/SyZqMLrFlme/SyZqMLrFlme_184_0_1441_811_0_x-large.jpg"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/entertainment/article/sjnf7sflmg"
+    }
+   ],
+   "time": "2026-12-11T09:46:36+00:00",
+   "readMin": 0.7
+  },
+  {
+   "id": "3302a3870f",
+   "type": "article",
+   "category": "politics",
+   "headline": "ירי במסגד במילווקי: ההרוג הוא שומר שהחל לעבוד באותו יום",
+   "paragraphs": [
+    "אדם אחד נהרג ואחר נפצע בירי במרכז האיסלאמי “דאווה” במילווקי, ויסקונסין. היורה, קיידן פיטרר בן ה־19, נורה למוות בזירה בידי אדם שהיה במקום; מפקד המשטרה הגדיר זאת “מתקפה מכוונת” נגד הקהילה המוסלמית.",
+    "ההרוג הוא השומר בכניסה, שהחל לעבוד במקום באותו יום. היורה לבש אפוד מגן שעליו צלב קרס, נשא כמה כלי נשק, ולפי דיווחים צילם את המתקפה בשידור חי. לפי “ניו יורק טיימס”, כ־150 איש היו במסגד לקראת סוף תפילה.",
+    "המשטרה הגדירה את הירי בידי העד “מעשה הרואי” שמנע פגיעה באחרים; ה־FBI מסייע בחקירה, וטראמפ עודכן. מפקד המשטרה ביקר את הפצת הסרטון ברשת. מושל המדינה אמר כי ליבם עם הקהילה המוסלמית."
+   ],
+   "images": [
+    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/12/BJNtQWcxQl/BJNtQWcxQl_0_0_850_479_0_large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/12/HkXuTxqgmx/HkXuTxqgmx_0_342_1179_1243_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/12/SyczXZcxXg/SyczXZcxXg_0_50_2200_1238_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/HkmID2AKlmx/HkmID2AKlmx_0_0_1280_720_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/ByxLPhRte7e/ByxLPhRte7e_0_0_1280_720_0_x-large.jpg"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/ryxoprtl7l"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1397790"
+    }
+   ],
+   "time": "2026-12-12T06:07:41+00:00",
+   "readMin": 0.8
+  },
+  {
+   "id": "29ed7c82d0",
    "type": "study",
    "category": "medical",
-   "headline": "קרום אפירטינלי עם foveoschisis: אוויר או BSS בסוף כריתת הזגוגית?",
+   "headline": "OCTA אחרי ניתוח ERM ו־MH: ה־DCP וה־FAZ הם הסמנים המבטיחים",
    "paragraphs": [
-    "מחקר רטרוספקטיבי השווה שני חומרי מילוי בסוף כריתת זגוגית בעיניים עם ERM מסוג foveoschisis: תמיסת BSS לעומת אוויר, לפי בחירת המנתח. נכללו 62 עיניים של 62 מטופלים (גיל ממוצע 69.5), עם מעקב של לפחות 6 חודשים.",
-    "הראייה השתפרה משמעותית בשתי הקבוצות (BCVA ממוצע מ־0.29 ל־0.07 logMAR בחצי שנה), ללא הבדל מובהק ביניהן. שיעור העיניים עם schisis ירד בשתיהן, וציסטות רשתית פנימיות פחתו באופן מובהק רק בקבוצת האוויר. שיבוש ה־EZ לא הראה החלמה משמעותית.",
-    "המשמעות: בחירת חומר המילוי לא שינתה את הראייה, וה־BCVA שלפני הניתוח היה הגורם החוזה העצמאי לתוצאה. החוקרים מציינים שהמשמעות הקלינית של הבדלי ה־OCT לא ברורה ושנדרשים מחקרים פרוספקטיביים."
+    "סקירה שיטתית (Acta Ophthalmol) בחנה שינויים במיקרווסקולטורה של הרשתית ובכורואיד ב־OCTA אחרי ניתוחי ERM, MH ו־RRD, וקשרם לתוצאי הראייה. נכללו 63 מחקרים בבני אדם: 16 על ERM, 19 על MH ו־31 על RRD.",
+    "ב־MH נצפתה לעיתים קרובות ירידה בשטח ה־FAZ אחרי סגירה אנטומית, שפורשה כהתכנסות רקמה לכיוון המרכז. ב־ERM המסלולים היו הטרוגניים, אך מדדי ה־DCP וגאומטריית ה־FAZ קשרו באופן עקבי יותר להחלמה מאשר מדדי השכבה השטחית. ב־RRD נמצאו לעיתים קרובות חריגות מתמשכות למרות היצמדות.",
+    "המסקנה: ל־OCTA ערך משלים בהבנת ההחלמה, ו־DCP ו־FAZ הם הסמנים העקביים ביותר. הכותבים מדגישים צורך בסטנדרטיזציה של הפרוטוקולים. זו סקירה איכותנית, ללא מטא־אנליזה."
    ],
    "images": [],
    "sources": [
     {
-     "name": "Clin Ophthalmol",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43168713/"
+     "name": "Acta Ophthalmol",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43152702/"
     },
     {
      "name": "DOI",
-     "url": "https://doi.org/10.2147/OPTH.S655476"
+     "url": "https://doi.org/10.1111/aos.70275"
+    }
+   ],
+   "time": "2026-12-08T00:00:00+00:00",
+   "readMin": 0.6,
+   "topic": "retina",
+   "meta": "סקירה שיטתית · 63 מחקרים · Acta Ophthalmol"
+  },
+  {
+   "id": "cc160632ff",
+   "type": "podcast",
+   "category": "podcasts",
+   "headline": "חיות כיס: נקמת הדונאטס",
+   "paragraphs": [
+    "לכבוד חנוכה אלון אמיצי יוצא למסע להחזרת כבודם של הדונאטס: בפופ־אפ של יום אחד, חמוש ב־120 יחידות, הוא מנסה להבין למה קרסה דאנקן דונאטס בישראל והאם אפשר להרוויח כסף מבצק מטוגן עם חור בארץ של סופגניות. עם אלון אמיצי ושאול אמסטרדמסקי."
+   ],
+   "images": [
+    "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2c/6a/19/2c6a19f4-0bbc-4dfb-f9d7-be6ad9954cf9/mza_13219943273970302781.jpg/600x600bb.jpg"
+   ],
+   "sources": [
+    {
+     "name": "חיות כיס Hayot Kiss",
+     "url": "https://omny.fm/shows/hayot-kiss/369"
+    }
+   ],
+   "time": "2026-12-09T03:00:00+00:00",
+   "readMin": 0.3,
+   "show": "חיות כיס Hayot Kiss",
+   "audio": "https://traffic.omny.fm/d/clips/23f697a0-7e6a-4e96-a223-a82c00962b12/dbe32976-5401-4c93-87ed-a919008d58ae/0081720e-2ab3-47d8-adfb-b51a010078b1/audio.mp3?utm_source=Podcast&in_playlist=1ea69f94-8d46-4ff2-aaca-a919008d58b8"
+  },
+  {
+   "id": "c261db0349",
+   "type": "article",
+   "category": "current",
+   "headline": "גולן נפגש עם המפכ״ל: פשיעה בחברה הערבית וטרור יהודי בראש הסדר",
+   "paragraphs": [
+    "השר לביטחון הפנים יאיר גולן נפגש ביום שישי לראשונה עם המפכ״ל דני לוי ועם נציב שב״ס קובי יעקובי. לפי N12, דרש להתמקד בפשיעה בחברה הערבית ובטרור יהודי ביהודה ושומרון, והנחה לפרסם נתוני פשיעה שלא פורסמו.",
+    "לוי יסיים את כהונתו המקורית, וגולן יחליט על הארכתה אחרי שילמד את השטח. לפי N12, יעקובי הודיע שלא ימשיך בתפקיד לאחר שהבין שכהונתו לא תוארך, והשר יחליט בשבועות הקרובים אם להחליף את דובר המשטרה.",
+    "ynet מזכיר שגולן, שנכנס לנעלי איתמר בן גביר, היה מבקר חריף של בן גביר ושל המפכ״ל. בהתאם להסכם הקואליציוני המשרד צפוי לחזור לשמו הקודם, המשרד לביטחון הפנים."
+   ],
+   "images": [
+    "https://img.mako.co.il/2026/12/11/n20-1112-DANI_YAIR-gdalim-1-1_re_autoOrient_w.jpg",
+    "https://img.mako.co.il/2024/07/01/eshkolot_partners.png",
+    "https://img.mako.co.il/2020/02/09/yollan_circle.png",
+    "https://img.mako.co.il/2026/04/28/F250202CG0002_autoOrient_i.jpg",
+    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/BySre2Ylme/BySre2Ylme_0_0_850_479_0_large.jpg"
+   ],
+   "sources": [
+    {
+     "name": "N12",
+     "url": "https://www.mako.co.il/news-politics/2026_q4/Article-ec082b90a6662a1026.htm"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hjlcdlkx7g"
+    }
+   ],
+   "time": "2026-12-12T06:00:00+00:00",
+   "readMin": 0.8
+  },
+  {
+   "id": "66015be247",
+   "type": "article",
+   "category": "ai",
+   "headline": "גוגל מרחיבה את SynthID: זיהוי גם של C2PA",
+   "paragraphs": [
+    "הכלי SynthID Detector של גוגל יודע מעכשיו לזהות גם אישורי תוכן של C2PA, כדי לסמן יותר מקרים של מדיה שנוצרה או נערכה בבינה מלאכותית ולספק מידע על אופן יצירתה.",
+    "SynthID הוא סימון מים של גוגל, שנתמך כרגע בידי מעט חברות, בהן OpenAI, Nvidia, Kakao ו־Apple. C2PA נתמך על ידי כלים רבים יותר, כמו פוטושופ ומצלמות של Canon, Nikon ו־Sony, ומתעד מי יצר את הקובץ, באילו כלים ומה השתנה בו.",
+    "גוגל הוסיפה שפלטפורמת HeyGen תתחיל להשתמש ב־SynthID, ושה־API שלה Verify AI, הבודק פיקסלים ומטא־דאטה של C2PA, זמין כעת באופן כללי לתמונות."
+   ],
+   "images": [
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602%2C15.469156959248%2C86.228123474121%2C73.518077575083&w=1200",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STEVIE_BONIFIELD_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=7.3305407463823%2C0%2C85.338918507235%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/Light-Phone-III-hero.jpg?quality=90&strip=all&crop=0.19488428745432%2C0%2C99.610231425091%2C100&w=2400",
+    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307446050.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400"
+   ],
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+    }
+   ],
+   "time": "2026-12-11T23:13:05+00:00",
+   "readMin": 0.7
+  },
+  {
+   "id": "a5fc6a68be",
+   "type": "article",
+   "category": "health",
+   "headline": "קרדיולוגים אמריקנים: להוסיף אימוני כוח ולוותר על כוס יין ביום",
+   "paragraphs": [
+    "איגוד הלב האמריקני (AHA) והקולג׳ האמריקני לקרדיולוגיה (ACC) עדכנו לראשונה מאז 2019 את ההנחיות למניעת מחלות לב אצל מי שעוד לא חלו. ההנחיות גובשו עם שבעה ארגונים נוספים ופורסמו בשני כתבי עת מובילים.",
+    "לצד ההמלצה הישנה ל־150 דקות בשבוע של פעילות אירובית בעצימות בינונית נוספה ההמלצה לפחות שני אימוני כוח בשבוע. לפי ynet, הם מסייעים להוריד לחץ דם, לשפר סוכר בדם ולהפחית התנגדות לאינסולין.",
+    "סקירה של האיגוד מ־2023 מצאה שבקרב מתאמני כוח הסיכון למחלות לב וכלי דם נמוך בכ־17% ולתמותה מכל סיבה בכ־15%, והתועלת הגדולה כבר ב־30 עד 60 דקות בשבוע. לפי האיגוד, כ־80% ממחלות הלב ניתנות למניעה באורח חיים בריא."
+   ],
+   "images": [
+    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/12/r1B11Hmd5e7e/r1B11Hmd5e7e_0_33_1000_563_0_large.jpg",
+    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2023/04/24/rklrDjmQh/rklrDjmQh_0_0_200_200_0_medium.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/12/r1B11Hmd5e7e/r1B11Hmd5e7e_0_48_1000_563_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/12/BklpyK5gme/BklpyK5gme_0_0_850_2599_0_xx-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/12/S1z11S7u9e7l/S1z11S7u9e7l_0_51_1000_563_0_x-large.jpg"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/health/article/hy3sl89gql"
+    }
+   ],
+   "time": "2026-12-12T07:21:38+00:00",
+   "readMin": 0.8
+  },
+  {
+   "id": "526d9a6ce2",
+   "type": "podcast",
+   "category": "podcasts",
+   "headline": "השקעות לעצלנים: צ׳קליסט דצמבר",
+   "paragraphs": [
+    "בחצות שבין 31 בדצמבר ל־1 בינואר שנת המס מתחלפת, וכסף שלא הוצאתם בזמן הלך. תמיר מנדובסקי עובר על הצ׳קליסט שהוא עושה בעצמו כל דצמבר: איך עצמאי שהוא גם שכיר חוסך 39,420 ש״ח בשנה, מהלך של מכירת נייר ערך מופסד וחיסכון במס על רווח אחר, ובדיקה שכמעט אף אחד לא עושה."
+   ],
+   "images": [
+    "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/43/24/05/432405e8-475e-9bcd-645a-2eff84ae7767/mza_10621112407198752165.png/600x600bb.jpg"
+   ],
+   "sources": [
+    {
+     "name": "השקעות לעצלנים - פודקאסט על כסף, השקעות והחיים עצמם",
+     "url": "https://podcasters.spotify.com/pod/show/tamirm/episodes/114-e3ts5qc"
+    }
+   ],
+   "time": "2026-12-10T04:13:00+00:00",
+   "readMin": 0.3,
+   "duration": "32 דק׳",
+   "show": "השקעות לעצלנים - פודקאסט על כסף, השקעות והחיים עצמם",
+   "audio": "https://anchor.fm/s/ef1f5500/podcast/play/130995468/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F438851206-44100-2-3dea2c940674e8.mp3"
+  },
+  {
+   "id": "1b88504ac9",
+   "type": "article",
+   "category": "politics",
+   "headline": "הפסקות אש בחגים בין רוסיה לאוקראינה, בצל תקיפות קטלניות",
+   "paragraphs": [
+    "טראמפ הודיע שסיכם עם פוטין על שתי הפסקות אש קצרות: 31 בדצמבר עד 2 בינואר, ו־6 עד 8 בינואר, וכן על חילופי שבויים של 1,702 מכל צד. בקרמלין טענו שפוטין הוא שיזם את השיחה, וזלנסקי הביע תמיכה והדגיש גם את 24 עד 26 בדצמבר.",
+    "ההודעה הגיעה שעות אחרי תקיפות: בפיצוץ מכונית תופת בקייב נהרגו ארבעה, בהם תת־אלוף בכיר בצבא אוקראינה ושני קצינים; ובתקיפת טיל על אוטובוס בזפוריז׳יה נהרגו לפחות 20 איש. זלנסקי כינה זאת “מעשה מטורף”.",
+    "לפי זלנסקי, החשוד בפיגוע בקייב קשור לרוסיה, חצה לפולין והוברח לבלארוס. במוסקבה לא הגיבו רשמית ומכחישים שהם פוגעים באזרחים."
+   ],
+   "images": [
+    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/Hy45qoYeml/Hy45qoYeml_0_0_850_479_0_large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2023/05/24/H1XGftoBn/H1XGftoBn_0_0_850_162_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2025/08/18/HyQvrslYlg/HyQvrslYlg_0_0_850_479_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/Hy45qoYeml/Hy45qoYeml_0_0_850_479_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/ryM11DUcYgml/ryM11DUcYgml_0_0_1280_853_0_x-large.jpg"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/b1sqwjfe7l"
+    },
+    {
+     "name": "N12",
+     "url": "https://www.mako.co.il/news-world/2026_q4/Article-a91c2e115a762a1032.htm"
+    },
+    {
+     "name": "הארץ",
+     "url": "https://www.haaretz.co.il/news/world/europe/2026-12-11/ty-article/.premium/000001a2-6587-d148-a9b7-e79fec7f0000"
+    }
+   ],
+   "time": "2026-12-12T01:58:00+00:00",
+   "readMin": 0.7
+  },
+  {
+   "id": "65069ad738",
+   "type": "video",
+   "category": "surgvideo",
+   "headline": "CataractCoach 3138: מתי נקרעה הקפסולה?",
+   "paragraphs": [
+    "לפי תיאור הסרטון: זיהוי הרגע המדויק של קרע בקפסולה האחורית מחייב לשים לב לרמזים עדינים, כמו העמקה פתאומית של החדר הקדמי, הצטמקות הפופילה, אובדן followability או striae חריגות בקפסולה. במקרה זה, הקפסולה נקרעה כנראה בזמן ניקוי הקורטקס, והטעות הקריטית מתרחשת בהוצאת ידית ה־I/A מהעין בלי להזריק קודם ויסקואלסטי."
+   ],
+   "images": [
+    "https://i2.ytimg.com/vi/Mnfw0N-mOio/hqdefault.jpg"
+   ],
+   "sources": [
+    {
+     "name": "Cataract Coach (Uday Devgan)",
+     "url": "https://www.youtube.com/watch?v=Mnfw0N-mOio"
+    }
+   ],
+   "time": "2026-12-09T10:00:35+00:00",
+   "readMin": 0.6,
+   "topic": "cataract",
+   "videoId": "Mnfw0N-mOio",
+   "channel": "Cataract Coach (Uday Devgan)"
+  },
+  {
+   "id": "425cc170eb",
+   "type": "article",
+   "category": "economy",
+   "headline": "וול סטריט: שבוע שני של ירידות, ומסחר 23 שעות ביממה",
+   "paragraphs": [
+    "וול סטריט ננעלה ביום שישי במגמה מעורבת: הדאו ירד 0.3%, ה־S&P 500 עלה 0.3% והנאסד״ק עלה 1.1%. אך הדאו וה־S&P סיימו את השבוע בירידה של כמעט 3%, השבוע השני ברציפות, והנאסד״ק ירד יותר מ־2%. הנפט בשפל של ארבעה חודשים.",
+    "לפי “גלובס”, ברודקום זינקה ביותר מ־8% אחרי דוחות מעל התחזיות. במקביל דווח כי חמש בורסות מרכזיות בארה״ב, בהן נאסד״ק, יעברו למסחר של 23 שעות ביממה, חמישה ימים בשבוע.",
+    "הכלכלן שלמה מעוז הגדיר ב“מעריב” את המהלך כשינוי מבני שיחזק את מעמד וול סטריט כמרכז קביעת המחירים. זו הערכתו האישית ולא עובדה מוכחת."
+   ],
+   "images": [
+    "https://res.cloudinary.com/globes/image/upload/t_800X392/v1663249613/direct/lo-lo-CeVj8lPBJSc-unsplash_ghwxwp.jpg",
+    "https://res.cloudinary.com/globes/image/upload/v1642335568/Digital/article/typewriter-2_xv4zrr.png",
+    "https://res.cloudinary.com/globes/image/upload/t_200X210/v1796739936/shutterstock_2836876945_gl1vhl.jpg",
+    "https://res.cloudinary.com/globes/image/upload/t_200X210/v1772016317/one%20time%20use%20only/NRF_7089_l3ubon.jpg",
+    "https://res.cloudinary.com/globes/image/upload/t_200X210/v1796918995/400_ggsjhc.jpg"
+   ],
+   "sources": [
+    {
+     "name": "גלובס",
+     "url": "https://www.globes.co.il/news/article.aspx?did=1001567145#utm_source=RSS"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1397765"
+    }
+   ],
+   "time": "2026-12-11T21:36:01+00:00",
+   "readMin": 0.7
+  },
+  {
+   "id": "7ba7a5246b",
+   "type": "podcast",
+   "category": "podcasts",
+   "headline": "שאול אמסטרדמסקי: מה הקשר בין מניית אנבידיה לכרטיס חישגד?",
+   "paragraphs": [
+    "בתוך שבועיים צנחה מניית אנבידיה ב־40% ואז זינקה ב־31% ביום אחד. התנודות מציבות את המשקיעים בפני פיתוי: למכור בזמן, לקנות בזול ולעשות רווח מהיר. אבל למה דווקא ההצלחה בניסיון הזה עלולה להיות מסוכנת יותר מהכישלון? הטור של שאול אמסטרדמסקי בכאן חדשות (סרטון ביוטיוב)."
+   ],
+   "images": [
+    "https://i.ytimg.com/vi/hoUTLlfD3og/hqdefault.jpg"
+   ],
+   "sources": [
+    {
+     "name": "כאן",
+     "url": "https://www.youtube.com/watch?v=hoUTLlfD3og"
+    }
+   ],
+   "time": "2026-12-06T08:50:42+00:00",
+   "readMin": 0.3,
+   "show": "שאול אמסטרדמסקי · כאן",
+   "audio": ""
+  },
+  {
+   "id": "64944d457a",
+   "type": "article",
+   "category": "politics",
+   "headline": "איראן דוחה סיוע רפואי אמריקני, ומשרד החוץ האיראני מכחיש שהוצע",
+   "paragraphs": [
+    "לפי שני בכירים אמריקנים שצוטטו, ממשל טראמפ הציע לאיראן סיוע בתרופות בשווי מאות מיליוני דולרים, במימון מדינות המפרץ, על רקע מחסור חמור ומגפת שפעת. משמרות המהפכה דחו את ההצעה.",
+    "הבית הלבן קיווה שהמחווה תסייע לבנות אמון ואולי להתניע מחדש מגעים על הסכם לסיום המלחמה. לפי הדיווח, המצור הימי מאפשר העברת סחורות הומניטריות, אך המלחמה ולחץ הממשל שיבשו את אספקת חומרי הגלם לייצור תרופות; מחירי תרופות מקומיות זינקו בעד 500%.",
+    "משרד החוץ האיראני הכחיש, לפי אל־ג׳זירה שצוטטה ב״מעריב״, שהיתה הצעה כזו. שני הצדדים אומרים אפוא דברים סותרים, ואין אישור עצמאי."
+   ],
+   "images": [
+    "https://img.mako.co.il/2026/06/17/1306_ibud_c1706_autoOrient_w.jpg",
+    "https://img.mako.co.il/2024/07/01/eshkolot_partners.png",
+    "https://img.mako.co.il/2025/07/18/barakk1807.png",
+    "https://img.mako.co.il/2026/11/11/n20-1111-trump_hamini-ibud-1-3_autoOrient_i.jpg",
+    "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_438,w_778/894192"
+   ],
+   "sources": [
+    {
+     "name": "N12",
+     "url": "https://www.mako.co.il/news-world/2026_q4/Article-8cc748ee8d662a1026.htm"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1397795"
+    },
+    {
+     "name": "גלובס",
+     "url": "https://www.globes.co.il/news/article.aspx?did=1001567146#utm_source=RSS"
+    }
+   ],
+   "time": "2026-12-12T06:41:12+00:00",
+   "readMin": 0.7
+  },
+  {
+   "id": "51d2b81206",
+   "type": "study",
+   "category": "medical",
+   "headline": "FGE כטיפול שני ב־MH מתמשך: סגירה ב־8 מ־8 עיניים",
+   "paragraphs": [
+    "סדרת מקרים רטרוספקטיבית (Retin Cases Brief Rep) בחנה שמונה עיניים עם חור מקולרי מלא־עובי שנשאר פתוח אחרי PPV ראשוני עם קילוף ILM וטמפונדת גז. כולן עברו FGE (חילוף נוזל־גז) משני.",
+    "נרשמה סגירה אנטומית מלאה בכל העיניים ושיפור בראייה בכולן. ה־THI אחרי הניתוח התאים לשיפור הראייה (ρ = −0.724, P = 0.042), ואילו MHI, HFF ו־PVCI, מדד חדש של קריסה אנכית, לא נקשרו באופן עצמאי לשיפור.",
+    "המחברים מציעים FGE כאפשרות פולשנית פחות לחור מתמשך אחרי כישלון ראשוני, בגישה סלקטיבית ומדורגת לפי OCT. מדובר ב־8 עיניים בלבד ובלי קבוצת ביקורת."
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Retin Cases Brief Rep",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43138343/"
+    },
+    {
+     "name": "DOI",
+     "url": "https://doi.org/10.1097/ICB.0000000000002009"
     }
    ],
    "time": "2026-12-04T00:00:00+00:00",
    "readMin": 0.6,
    "topic": "retina",
-   "meta": "מחקר רטרוספקטיבי · 62 עיניים · מעקב 6 חודשים · Clin Ophthalmol"
+   "meta": "סדרת מקרים רטרוספקטיבית · 8 עיניים · Retin Cases Brief Rep"
   },
   {
-   "id": "a37b9f7399",
+   "id": "6acc89343d",
    "type": "article",
-   "category": "health",
-   "headline": "נפצעו קשה בצבא, עברו שיקום מפרך – והחליטו ללמוד רפואה",
+   "category": "culture",
+   "headline": "גוטייה תובע את דואצ׳י ב־10 מיליון דולר: “לא קיבלתי דולר אחד”",
    "paragraphs": [
-    "יואב אנגל (22), סטודנט שנה ב׳ לרפואה באוניברסיטת תל־אביב, איבד את רגלו כתותחן בעזה ב־8 בדצמבר 2023. בחדר הדיסקציות עמד שעתיים על פרוטזה. “אני רואה בזה ספורט”, הוא אומר.",
-    "הוא אחד מכמה לוחמים שנפצעו אנושות ושבים עכשיו למסדרונות בתי החולים — בחלוק לבן, מהצד השני של המיטה. רוב מי שעברו טיפול נמרץ נשבעים לא לחזור לשם; הם בחרו בדיוק בזה.",
-    "אנגל גדל בבית רפואי: בנם של פרופ׳ ענת אנגל, מנהלת בית החולים וולפסון, ושל ד״ר איציק אנגל, מנהל היחידה לניתוחי עמוד שדרה במאיר. את ההכשרה האמיתית, כך הכתבה, קיבל בטיפול נמרץ."
+    "המוזיקאי האוסטרלי גוטייה (ווטר דה באקר) הגיש תביעה בסך 10 מיליון דולר נגד הראפרית דואצ׳י (ג׳יילה היקמון) בגין הפרת זכויות יוצרים, בטענה שלא קיבל דולר אחד על השימוש בלהיט Somebody That I Used to Know משנת 2011.",
+    "השיר סומפל בשיר Anxiety של דואצ׳י, שהוקלט במקור ב־2019 ביוטיוב, חזר והוקלט ב־2025 אחרי שהפך לוויראלי בטיקטוק. לצד דואצ׳י נתבעות קפיטול רקורדס, יוניברסל מיוזיק גרופ וטופ דוג.",
+    "לפי כתב התביעה, יומיים לפני היציאה פנתה סוכנות להסדרת זכויות אל חברת התקליטים של גוטייה והבהירה שדואצ׳י רוצה להסדיר את השימוש כראוי. זו גרסת התובע; הנתבעות טרם הגיבו בחומר שנאסף."
    ],
    "images": [
-    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/Byg74yDHg7x/Byg74yDHg7x_0_0_1920_1080_0_large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/08/ByxmXa8He7e/ByxmXa8He7e_0_0_3000_2001_0_x-large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/08/Hy2LLhSeXx/Hy2LLhSeXx_0_0_1329_2362_0_x-large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/08/B1NDTUHgmg/B1NDTUHgmg_0_0_2000_3000_0_x-large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/08/SJgBg1qBlXx/SJgBg1qBlXx_0_0_2000_1126_0_x-large.jpg"
+    "https://img.mako.co.il/2026/12/11/GotyeDoechii_1112_I_re_autoOrient_w.jpg",
+    "https://img.mako.co.il/2024/07/01/eshkolot_partners.png",
+    "https://img.mako.co.il/2022/04/11/amita.png"
+   ],
+   "sources": [
+    {
+     "name": "N12",
+     "url": "https://www.mako.co.il/news-entertainment/2026_q4/Article-073c4a6b50762a1026.htm"
+    }
+   ],
+   "time": "2026-12-12T05:24:00+00:00",
+   "readMin": 0.8
+  },
+  {
+   "id": "35d56ae32f",
+   "type": "podcast",
+   "category": "podcasts",
+   "headline": "המרקרים: “וורן באפט היה הבוס שלי 20 שנה”",
+   "paragraphs": [
+    "בראיון ראשון מאז מותו של וורן באפט מספר יעקב הרפז, נשיא “ישקר”, לגיא רולניק על שני עשורים שבהם דיווח ישירות לאחד המשקיעים המשפיעים בעולם. האם מרכז הפעילות של “ישקר” בגליל, המעסיקה יותר מ־3,500 עובדים, יישאר בישראל גם אחרי לכתו של באפט? הרפז חושש מהעתיד, אבל לא מהחלטה שתתקבל מיד. פרק 402 של “האינטרסנטים” מבית TheMarker."
+   ],
+   "images": [
+    "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/07/b7/04/07b70453-7b3b-8541-777e-4a4c57af23c2/mza_4205213924129249441.jpg/600x600bb.jpg"
+   ],
+   "sources": [
+    {
+     "name": "האינטרסנטים",
+     "url": "https://omny.fm/shows/program-19/20-402"
+    }
+   ],
+   "time": "2026-12-10T09:33:14+00:00",
+   "readMin": 0.4,
+   "show": "האינטרסנטים",
+   "audio": "https://traffic.omny.fm/d/clips/397b9456-4f75-4509-acff-ac0600b4a6a4/161f6359-650a-4e72-9090-ac07017cc8e0/36d942ce-a1a8-4037-ac83-b51c008a2ed5/audio.mp3?utm_source=Podcast&in_playlist=f4c15dc2-8e2b-4391-b534-ac07017cc8f8"
+  },
+  {
+   "id": "e32cd99be8",
+   "type": "article",
+   "category": "current",
+   "headline": "הבטחות של 15 מיליארד שקל לצפון נמחקו מההסכם הקואליציוני",
+   "paragraphs": [
+    "בספטמבר הכריז איזנקוט, לצד ראש המועצה האזורית מטה אשר משה דוידוביץ׳, כי דוידוביץ׳ ימונה שר לשיקום ופיתוח הצפון והדרום. דוידוביץ׳ שובץ במקום ה־40 ברשימה מתוך הבנה שימונה במינוי מקצועי.",
+    "בפועל, לפי ynet, את התפקיד, תחת התואר שרת המנהלות וההתיישבות, קיבלה אושרת גני גונן, בלי ניסיון בתחום. תיק פיתוח הנגב והגליל מיועד ליהדות התורה. ראשי רשויות בצפון הביעו תסכול.",
+    "במפלגת ישר מסבירים שאיזנקוט נאלץ שלא לעמוד בהתחייבות בגלל “אילוצים פוליטיים”, אף שהתיק נשאר בידי המפלגה. לפי הכותרת, הבטחות בהיקף 15 מיליארד שקל לצפון נמחקו מההסכם הקואליציוני."
+   ],
+   "images": [
+    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/20/H1L80hVhfx/H1L80hVhfx_0_182_3000_1688_0_large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/09/HyFUwlweXe/HyFUwlweXe_0_0_850_199_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/picserver5/crop_images/2024/01/10/HkIAWk2ua/HkIAWk2ua_0_0_200_200_0_medium.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/09/07/ByTomZn00Ge/ByTomZn00Ge_0_134_1280_720_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/10/20/H1L80hVhfx/H1L80hVhfx_0_182_3000_1688_0_x-large.jpg"
    ],
    "sources": [
     {
      "name": "ynet",
-     "url": "https://www.ynet.co.il/health/article/yokra14982260"
+     "url": "https://www.ynet.co.il/news/article/bkwpnvflme"
     }
    ],
-   "time": "2026-12-10T22:00:00+00:00",
+   "time": "2026-12-12T07:18:11+00:00",
    "readMin": 0.7
   },
   {
-   "id": "9faa804c82",
+   "id": "7046cccf7c",
+   "type": "article",
+   "category": "ai",
+   "headline": "סוכן ה־AI Instinct מגיע עם אפליקציה: וואטסאפ מגבילה סוכנים",
+   "paragraphs": [
+    "וואטסאפ של מטא מגבילה החל מ־14 בדצמבר את אופן השימוש בעוזרים אישיים מבוססי AI, ובעקבות זאת סוכן ה־AI של Instinct יוסר ממנה. נואה שין, מנכ״ל Instinct, אמר שהסוכן של החברה יוסר מהאפליקציה, מלבד אירופה, ברזיל וטורקיה, שם רגולטורים פעלו נגד חסימת עוזרים מתחרים.",
+    "המשתמשים יוכלו להגיע לסוכן בדרכים אחרות: RCS בארה״ב, אפליקציית אנדרואיד, גרסת בדיקה ל־iOS, וכן טלגרם וסיגנל.",
+    "גם סטארט־אפים אחרים, כמו Twin, נדחקים מוואטסאפ. לפי TechCrunch, בעבר כבר הטילה וואטסאפ הגבלות על צ׳טבוטים כלליים, וכעת היא מחמירה."
+   ],
+   "images": [
+    "https://techcrunch.com/wp-content/uploads/2024/09/723b22a81ff6a760c4520b963b43451e.png?w=150"
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+    }
+   ],
+   "time": "2026-12-11T07:41:20+00:00",
+   "readMin": 0.5
+  },
+  {
+   "id": "e5fb4f2819",
+   "type": "video",
+   "category": "surgvideo",
+   "headline": "Patwardhan: PPC בניתוח קטרקט בשידור חי",
+   "paragraphs": [
+    "לפי תיאור הסרטון: ניתוח פאקו בשידור חי של ד״ר סורב פטווארדהאן על קטרקט עם PPC. תיאור הסרטון עצמו כולל רק הפניה להדרכות פאקו של הערוץ, ולכן הכותרת היא המידע היחיד על התוכן."
+   ],
+   "images": [
+    "https://i2.ytimg.com/vi/9cBCvzxPts0/hqdefault.jpg"
+   ],
+   "sources": [
+    {
+     "name": "PhacoTips (Sourabh Patwardhan)",
+     "url": "https://www.youtube.com/watch?v=9cBCvzxPts0"
+    }
+   ],
+   "time": "2026-12-12T00:34:10+00:00",
+   "readMin": 0.5,
+   "topic": "cataract",
+   "videoId": "9cBCvzxPts0",
+   "channel": "PhacoTips (Sourabh Patwardhan)"
+  },
+  {
+   "id": "a6182818a6",
    "type": "study",
    "category": "medical",
-   "headline": "חור מקולרי מיופי עם היפרדות רשתית: שמן סיליקון מול C3F8 אחרי ניתוח כושל",
+   "headline": "החלפת עדשה עם iris-claw רטרופופילרי: PPV מול ויטרקטומיה קדמית",
    "paragraphs": [
-    "מחקר רטרוספקטיבי בחן 36 עיניים עם קוצר ראייה גבוה והיפרדות רשתית על רקע חור מקולרי (MHRD) שנמשכה אחרי ניתוח ראשוני שכשל. כולן עברו ניתוח חוזר עם inverted ILM flap: 18 עם שמן סיליקון ו־18 עם גז C3F8.",
-    "סגירה כלשהי של החור הושגה ב־94.4% מהעיניים עם סיליקון לעומת 55.6% עם C3F8 (P=0.018). שחזור ה־ELM וה־EZ היה גבוה יותר עם סיליקון, ואחרי התאמה ל־BCVA שלפני הניתוח הראייה הייתה טובה יותר בכ־0.4–0.5 logMAR מחודשיים ואילך.",
-    "המחברים מסיקים שסיליקון עשוי להיות אפשרות שימושית בקבוצה מאתגרת זו. מדובר במחקר רטרוספקטיבי קטן, והתוצאות מחכות לאישוש במחקרים פרוספקטיביים."
+    "מחקר רטרוספקטיבי משווה (BMC Ophthalmol, סנט גאלן, שווייץ) בחן החלפת IOL עם עדשת iris-claw רטרופופילרית עם PPV של 23G או בלעדיו, כשחלק מהמנתחים בוחרים PPV באופן קבוע ואחרים רק ויטרקטומיה קדמית. נכללו 120 עיניים, 60 בכל קבוצה.",
+    "הניתוח מחדש נדרש ב־1.7% מקבוצת ה־PPV ו־10% מהקדמית (p = 0.114, לא מובהק). סיבוכים היו שכיחים יותר בקבוצה הקדמית: 45% לעומת 18.3% (p = 0.003), בעיקר בקטע הקדמי (prolapse של זגוגית, דליפת פצע והיפוטוניה). ב־PPV בוצע לייזר בכ־10% וקריו ב־8.3% מהעיניים. הראייה השתפרה בשתי הקבוצות באופן דומה.",
+    "המחברים מזהירים שהבדלי האינדיקציות והתכנון הרטרוספקטיבי מונעים הסקת סיבתיות, והגישה צריכה להיות אישית לפי הממצאים הטרום־ניתוחיים."
    ],
    "images": [],
    "sources": [
     {
-     "name": "Front Med (Lausanne)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43163045/"
+     "name": "BMC Ophthalmol",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43161765/"
     },
     {
      "name": "DOI",
-     "url": "https://doi.org/10.3389/fmed.2026.1983945"
+     "url": "https://doi.org/10.1186/s12886-026-05570-6"
     }
    ],
    "time": "2026-11-25T00:00:00+00:00",
    "readMin": 0.6,
-   "topic": "retina",
-   "meta": "מחקר רטרוספקטיבי · 36 עיניים · מעקב ממוצע 46 חודשים · Front Med"
-  },
-  {
-   "id": "0e8a32cb1e",
-   "type": "article",
-   "category": "economy",
-   "headline": "“לעשות כסף זה לא המטרה”: התוכנית של אסף רפפורט למקדונלד׳ס",
-   "paragraphs": [
-    "אסף רפפורט, מייסד Wiz שמכר אותה לגוגל ב־32 מיליארד דולר, מצטרף עם שותפיו לזיכיון מקדונלד׳ס בישראל. המהלך הפתיע את עולם ההייטק והמסעדנות, ומוכר כאנקדוטה: רפפורט ידוע באהבתו לג׳אנק פוד.",
-    "מקורבים לעסקה מבטלים את הפרשנות הרגשית: זו החלטה כלכלית מחושבת. הרשת, עם מאות סניפים ואלפי עובדים, התנהלה שנתיים בלי זכיין ונשארה רווחית — כך שאין צורך להזרים אליה כסף.",
-    "רפפורט והשותפים לא יהיו בניהול היומיומי, שיימסר למנהלים בשטח. את התרומה שלהם הם רואים בחזון ובכיוון אסטרטגי."
-   ],
-   "images": [
-    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/10/yk14986063/yk14986063_0_0_1087_612_0_large.jpg",
-    "https://ynet-pic1.yit.co.il/picserver5/crop_images/2022/03/08/ByzhPaV11c/ByzhPaV11c_647_341_572_572_0_medium.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/10/yk14986063/yk14986063_0_0_1087_800_0_x-large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/10/rkJQGPOlQe/rkJQGPOlQe_0_0_3000_2685_0_xx-large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/10/yk14984862/yk14984862_0_0_803_505_0_x-large.jpg"
-   ],
-   "sources": [
-    {
-     "name": "ynet",
-     "url": "https://www.ynet.co.il/economy/article/yokra14971128"
-    }
-   ],
-   "time": "2026-12-11T05:11:28+00:00",
-   "readMin": 0.6
-  },
-  {
-   "id": "82a38d5de4",
-   "type": "study",
-   "category": "medical",
-   "headline": "חור מקולרי בקוצר ראייה גבוה: קילוף ILM או inverted flap?",
-   "paragraphs": [
-    "מחקר קוהורטה רטרוספקטיבי של מנתח אחד כלל 188 עיניים עם קוצר ראייה גבוה וחור מקולרי עובר־עובי ראשוני (2013–2023). כולן עברו PPV בגודל 23G עם קילוף ILM או עם inverted ILM flap, וסוג הסגירה סווג אחרי 6 חודשים לפי מערכת Rossi.",
-    "שיעור הסגירה הכולל היה 97.3%, ללא הבדל מובהק בין הטכניקות. אחרי קילוף ILM נמצאה בעיקר סגירה מסוג 1 (84.3% מול 60.8%), ואחרי flap סגירה מסוג 2 (36.3% מול 13.3%, P<0.001). ה־BCVA השתפר בממוצע בכ־15 אותיות ETDRS.",
-    "ה־inverted flap וחומרת הסטפילומה חזו סגירה מסוג 2, שהתלוותה לשחזור חיצוני מופחת של הרשתית. התוצאה הראייתית הסופית תלתה בשחזור ה־ELM וה־EZ ובחומרת הסטפילומה."
-   ],
-   "images": [],
-   "sources": [
-    {
-     "name": "Retina",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43159647/"
-    },
-    {
-     "name": "DOI",
-     "url": "https://doi.org/10.1097/IAE.0000000000005077"
-    }
-   ],
-   "time": "2026-12-09T00:00:00+00:00",
-   "readMin": 0.6,
-   "topic": "retina",
-   "meta": "מחקר רטרוספקטיבי · 188 עיניים · מנתח אחד, 23G · Retina"
-  },
-  {
-   "id": "b291117c9c",
-   "type": "article",
-   "category": "ai",
-   "headline": "ג׳נסן הואנג שוב בקונגרס: תוכנית חדשה נגד הברחת שבבים לסין",
-   "paragraphs": [
-    "מנכ״ל אנבידיה העיד בפעם השלישית החודש, הפעם בדיון סגור בוועדת המודיעין של בית הנבחרים, בעקבות החשד ששבבי אנבידיה הוסטו לסין דרך חברת Megaspeed.",
-    "לפני הדיון הציג תוכנית: אנבידיה תספק לספקי ענן מערכות שלמות במקום רכיבים, תישאר הבעלים שלהן, תחייב חשיפת כל משתמשי הקצה ותבצע ביקורות פיזיות. “ספק ענן לא יכול למכור מחדש מערכות שאינן בבעלותו”, אמר.",
-    "חברי הקונגרס לא התרשמו: “אני לא יודע אם זו פעילות פלילית או רשלנות מדהימה”, אמר ח״כ פט פאלון. לפי ה־Wall Street Journal, החקירה מתרחבת לאופן שבו משרד המסחר מנהל את בקרות היצוא."
-   ],
-   "images": [
-    "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
-    "https://techcrunch.com/wp-content/uploads/2025/05/russell-e1755718978143.jpg?w=490",
-    "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?w=668",
-    "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=562",
-    "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308533876.jpeg?w=563"
-   ],
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
-    },
-    {
-     "name": "The Verge",
-     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
-    }
-   ],
-   "time": "2026-12-11T15:59:27+00:00",
-   "readMin": 0.7
-  },
-  {
-   "id": "01ff709a05",
-   "type": "study",
-   "category": "medical",
-   "headline": "סימן ב־OCT לפני ניתוח חור מקולרי שמרמז על החלמה חלקית יותר",
-   "paragraphs": [
-    "חוקרים בדקו אם הצטברויות היפר־רפלקטיביות מעל ה־RPE (SRHA) בסריקת OCT שלפני הניתוח קשורות להחלמה אחרי ניתוח חור מקולרי עובר־עובי אידיופתי. נבדקו 38 עיניים שעברו PPV והגיעו לסגירה אנטומית: 24 בלי SRHA ו־14 עם.",
-    "המאפיינים לפני הניתוח היו דומים בין הקבוצות והחור נסגר בכולן, אך שנה אחרי הניתוח הראייה הייתה גרועה יותר בקבוצת ה־SRHA (P=0.039) ושיבוש ה־EZ היה נרחב יותר (P=0.04). גם משרעות ה־ffERG וה־pERG היו נמוכות יותר בקבוצה זו.",
-    "המשמעות האפשרית: SRHA לפני הניתוח עשויות לשמש סמן להחלמה תפקודית חלקית גם כשהסגירה האנטומית מוצלחת. זהו מחקר קטן ורטרוספקטיבי, והניתוח הרב־משתני תואר כחקרני."
-   ],
-   "images": [],
-   "sources": [
-    {
-     "name": "Ophthalmologica",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43159341/"
-    },
-    {
-     "name": "DOI",
-     "url": "https://doi.org/10.1159/oph/aeeag021"
-    }
-   ],
-   "time": "2026-12-09T00:00:00+00:00",
-   "readMin": 0.6,
-   "topic": "retina",
-   "meta": "מחקר רטרוספקטיבי · 38 עיניים · מעקב שנה · Ophthalmologica"
-  },
-  {
-   "id": "88819b7bf6",
-   "type": "article",
-   "category": "culture",
-   "headline": "“הרצח של ג׳ונבנה רמזי” בנטפליקס: סדרה שמתקשה להצדיק את קיומה",
-   "paragraphs": [
-    "מיני־סדרה בת שישה פרקים שעלתה השבוע חוזרת לאחד התיקים הלא־פתורים המפורסמים באמריקה — רצח הילדה בת השש מבולדר ב־1996 — בדיוק לקראת 30 שנה למקרה.",
-    "הסדרה נוצרה במקור ב־2024 עבור פרמאונט פלוס. אחרי המיזוג עם סקיידאנס ההנהלה החדשה ירדה ממנה, ונטפליקס קנתה אותה.",
-    "המבקר של ynet לא מתרשם: היא “בקושי מסמנת וי אחד” ברשימת מה שצופה מצפה מסדרת פשע אמיתי — מתח, זווית חדשה, פתרון. התיק, כזכור, עדיין לא נפתר."
-   ],
-   "images": [
-    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/26/HyRWpLSk7l/HyRWpLSk7l_427_96_1983_1117_0_large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/HJM2amYgQx/HJM2amYgQx_343_136_2290_1288_0_x-large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/r1PKaXFl7x/r1PKaXFl7x_0_87_3000_1688_0_x-large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/BJ11vtaXtgml/BJ11vtaXtgml_0_1_3000_1688_0_x-large.jpg"
-   ],
-   "sources": [
-    {
-     "name": "ynet",
-     "url": "https://www.ynet.co.il/entertainment/article/syp5e7yxxl"
-    }
-   ],
-   "time": "2026-12-11T09:14:21+00:00",
-   "readMin": 0.6
-  },
-  {
-   "id": "a6405d7a35",
-   "type": "study",
-   "category": "medical",
-   "headline": "עדשות לפרסביופיה: EDOF אסימטרי מול טריפוקלית דיפרקטיבית. מי נותנת פחות הילה?",
-   "paragraphs": [
-    "ניסוי אקראי פרוספקטיבי בן 36 מטופלים עם קטרקט דו־צדדי השווה שתי אסטרטגיות להשתלת עדשות לתיקון פרסביופיה: EDOF אסימטרי (MiniWell בעין הדומיננטית ו־MiniWell Proxa בעין השנייה) מול עדשה טריפוקלית דיפרקטיבית דו־צדדית (FineVision POD F).",
-    "אחרי 3 חודשים שטח ההילה הדו־עיני היה קטן יותר בקבוצת ה־EDOF (0.65 מול 1.48 ס״מ², ירידה יחסית של 56.2%). הראייה הבינונית ללא תיקון הייתה טובה יותר ב־EDOF (P=0.03) והראייה הרחוקה ללא תיקון טובה יותר בטריפוקלית (P=0.01). בראייה לקרוב לא נמצא הבדל רלוונטי.",
-    "ניתוח משני חקרני הצביע על יתרון ל־EDOF ברגישות לניגודיות ובציון הסנוור בשאלון NEI RQL-42. המחברים מדגישים ששתי האסטרטגיות נתנו תוצאות מצוינות, ושההבדלים הם ברמת האסטרטגיה ולא של עדשה בודדת."
-   ],
-   "images": [],
-   "sources": [
-    {
-     "name": "J Refract Surg",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43158697/"
-    },
-    {
-     "name": "DOI",
-     "url": "https://doi.org/10.3928/1081597X-20261012-03"
-    }
-   ],
-   "time": "2026-12-01T00:00:00+00:00",
-   "readMin": 0.7,
    "topic": "cataract",
-   "meta": "ניסוי אקראי · 36 מטופלים · מרכז יחיד · J Refract Surg"
+   "meta": "רטרוספקטיבי משווה · 120 עיניים · BMC Ophthalmol"
   },
   {
-   "id": "8c9c4ced64",
-   "type": "article",
-   "category": "politics",
-   "headline": "מוצאי שבת בתל אביב: שתי הפגנות, ודאגה מגל הסתה ברשת",
-   "paragraphs": [
-    "המשטרה נערכת בכוחות גדולים לשתי הפגנות: תומכי הממשלה היוצאת ברחוב קפלן, בקריאת נתניהו “להציל את המדינה”, ועצרת “כן לשינוי – לא לשנאה” של משפחות נפגעי 7 באוקטובר בכיכר החטופים. חסימות כבישים החל מ־17:30.",
-    "מארגני העצרת בכיכר טוענים שהקריאה לקפלן נועדה לבזות אותם. ברקע, ב־N12 מתארים גל איומים והסתה ברשתות נגד איזנקוט וחברי הקואליציה, כולל קריאות לשחרור יגאל עמיר.",
-    "בדיקה של Fake Reporter מצאה קפיצה מ־299 ציוצים ביום בממוצע ל־2,320 ב־2 בדצמבר, כמעט פי שמונה, כשכ־40% מהם כוללים האשמות בבגידה."
-   ],
-   "images": [
-    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/S1Fz5otgQl/S1Fz5otgQl_0_0_850_479_0_large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/09/HyFUwlweXe/HyFUwlweXe_0_0_850_199_0_x-large.jpg",
-    "https://ynet-pic1.yit.co.il/picserver5/crop_images/2021/09/23/ryii2atQY/ryii2atQY_0_0_200_200_0_medium.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/S1Fz5otgQl/S1Fz5otgQl_0_0_850_479_0_x-large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/BJafhmFlme/BJafhmFlme_0_0_818_1024_0_x-large.jpg"
-   ],
-   "sources": [
-    {
-     "name": "ynet",
-     "url": "https://www.ynet.co.il/news/article/hyeyxdtxqx"
-    },
-    {
-     "name": "N12",
-     "url": "https://www.mako.co.il/news-politics/2026_q4/Article-7812e3cf7e462a1032.htm"
-    }
-   ],
-   "time": "2026-12-11T17:22:18+00:00",
-   "readMin": 0.7,
-   "gap": "ynet מתמקד בשתי ההפגנות ובחסימות הכבישים ובקריאה של נתניהו להגיע לקפלן; N12 מתמקד בגל האיומים בקבוצת וואטסאפ שמארגנת את ההפגנה ברחוב קפלן."
-  },
-  {
-   "id": "d078518476",
-   "type": "study",
-   "category": "medical",
-   "headline": "קיבוע Yamane: כריתת זגוגית קדמית או דרך ה־pars plana?",
-   "paragraphs": [
-    "מחקר רב־מרכזי רטרוספקטיבי כלל 146 עיניים בסיכון גבוה שעברו קיבוע haptic תוך־סקלרלי בשיטת Yamane: בגלל נקע עדשה או IOL פוסט־טראומטי, או אפקיה אחרי ניתוח קטרקט מסובך עם איבוד זגוגית. 66 עיניים קיבלו כריתה קדמית (AV) ו־80 כריתת PPV.",
-    "היפרדות רשתית אירעה ב־10.6% מעיני ה־AV ובאף עין בקבוצת ה־PPV (P=0.003). דימום זגוגית היה שכיח יותר אחרי AV (15.2% מול 2.5%), וכך גם ניתוח חוזר (21.2% מול 3.8%) ועליית לחץ תוך־עיני (33.3% מול 13.8%). שיפור הראייה היה דומה בין הקבוצות.",
-    "המחברים מסיקים ש־PPV נקשרה בפחות סיבוכים ויטריאורטיניאליים ובפחות ניתוחים חוזרים, בלי פגיעה בראייה או ביציבות ה־IOL. מדובר במחקר רטרוספקטיבי."
-   ],
-   "images": [],
-   "sources": [
-    {
-     "name": "Retina",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43159649/"
-    },
-    {
-     "name": "DOI",
-     "url": "https://doi.org/10.1097/IAE.0000000000005093"
-    }
-   ],
-   "time": "2026-12-09T00:00:00+00:00",
-   "readMin": 0.6,
-   "topic": "cataract",
-   "meta": "מחקר רב־מרכזי רטרוספקטיבי · 146 עיניים בסיכון גבוה · Retina"
-  },
-  {
-   "id": "ce7ff62bfa",
-   "type": "article",
-   "category": "politics",
-   "headline": "קייב: פיצוץ מכונית תופת, ובמקביל — הכרזה על הפסקת אש בחגים",
-   "paragraphs": [
-    "בפיצוץ מכונית תופת במרכז קייב נהרגו ארבעה, בהם תת־אלוף סרהיי סירצ׳נקו, סגן מפקד פיקוד הצפון, ושני קצינים נוספים. התביעה האוקראינית סיווגה זאת כפיגוע טרור ופתחה בחקירה; באוקראינה מאשימים את רוסיה.",
-    "לפי “הארץ”, 25 בני אדם נהרגו בתקיפות רוסיות על שני אוטובוסים במחוז זפורז׳יה. זלנסקי כינה זאת “מעשה מטורף, פראי ומכוון”.",
-    "על רקע זה מסר טראמפ שסיכם עם פוטין על שתי הפסקות אש בנות שלושה ימים בתקופת החגים ובשנה החדשה."
-   ],
-   "images": [
-    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/ryM11DUcYgml/ryM11DUcYgml_0_131_1280_723_0_large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/ryM11DUcYgml/ryM11DUcYgml_0_131_1280_723_0_xx-large.jpg",
-    "https://img.haarets.co.il/bs/000001a2-65d5-d770-afb7-e5ff92b80000/ab/a4/7f1942e443c582c79d6adeb5fe99/456825.jpg?width=108&height=81"
-   ],
-   "sources": [
-    {
-     "name": "ynet",
-     "url": "https://www.ynet.co.il/news/article/rks3wyfgxx"
-    },
-    {
-     "name": "הארץ",
-     "url": "https://www.haaretz.co.il/news/world/europe/2026-12-11/ty-article/000001a2-6587-d148-a9b7-e79fec7f0000"
-    }
-   ],
-   "time": "2026-12-11T15:54:33+00:00",
-   "readMin": 0.6,
-   "gap": "ynet מדווח על הפיצוץ ועל זהות ההרוגים בלבד; הארץ מוסיף את דברי טראמפ על הסכמת פוטין להפסקת אש בחגים ואת 25 ההרוגים בתקיפות על אוטובוסים במחוז זפורז׳יה."
-  },
-  {
-   "id": "84dd650db6",
-   "type": "study",
-   "category": "medical",
-   "headline": "קטרקט צפוף חום או שחור: MSICS מול פאקואמולסיפיקציה",
-   "paragraphs": [
-    "מחקר קוהורטה מבית חולים אוניברסיטאי גדול בבריטניה השווה ניתוח MSICS ידני לפאקואמולסיפיקציה בקטרקט צפוף חום או שחור. נכללו 17 עיניים בקבוצת ה־MSICS ו־56 בקבוצת הפאקו, עם בדיקה לפני הניתוח ושישה שבועות אחריו.",
-    "אחוז העיניים עם BCVA טוב מ־6/18 היה נמוך יותר אחרי MSICS (59% מול 84%, P=0.043) והאסטיגמציה השיורית הייתה גבוהה יותר (P<0.001). מנגד, אינדקס הבטיחות היה טוב יותר ב־MSICS (P<0.001) והחיזוי הרפרקטיבי היה דומה בין הקבוצות.",
-    "המחברים מסכמים ש־MSICS נשארת חלופה מועילה בקטרקטים צפופים נבחרים. בשש מתוך שבע העיניים עם BCVA נמוך מ־6/12 בקבוצת ה־MSICS, הפרוגנוזה הייתה זהירה בגלל מחלות עיניים נלוות."
-   ],
-   "images": [],
-   "sources": [
-    {
-     "name": "Oman J Ophthalmol",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43152136/"
-    },
-    {
-     "name": "DOI",
-     "url": "https://doi.org/10.4103/ojo.ojo_444_25"
-    }
-   ],
-   "time": "2026-10-29T00:00:00+00:00",
-   "readMin": 0.6,
-   "topic": "cataract",
-   "meta": "מחקר קוהורטה · 73 עיניים (17 MSICS, 56 פאקו) · בריטניה · Oman J Ophthalmol"
-  },
-  {
-   "id": "75df74f726",
+   "id": "58580f8b7d",
    "type": "article",
    "category": "leisure",
-   "headline": "הדצמבר הקר ביותר מאז 1994 – ועדיין לא נגמר",
+   "headline": "מי מחליט על הצבע של השנה? פנטון בחרה ב“אקווה ספלאש” ל־2027",
    "paragraphs": [
-    "עשרת הימים הראשונים של דצמבר היו הקרים ביותר לתקופה זו מאז 1994, לפי דו״ח של ד״ר עמוס פורת מהשירות המטאורולוגי.",
-    "בממוצע ירדו ברחבי הארץ כ־37.5% מכמות הגשם השנתית, לעומת פחות מ־25% בדרך כלל בשלב הזה. באשדוד כבר ירדו 342 מ״מ (81% מהכמות לחורף שלם), באשקלון 375 מ״מ (80%).",
-    "בתל אביב ירדה מחצית מהכמות הממוצעת לעונה. התחזית לסוף השבוע: התחממות קלה, אבל הגשם עוד לא נעלם."
+    "פנטון הכריזה השבוע על צבע השנה ל־2027: “אקווה ספלאש”. לפי הכתבה ב“גלובס”, הגוון נועד לסמל התחדשות ופתיחות לשינויים, ובנימוק הובאו מילים כמו אמפתיה, צמיחה ואיזון, ומסר סביבתי חיובי לאוקיינוס.",
+    "פנטון היא הסמכות הבינלאומית לסטנדרטיזציה של צבעים. מאז 1963 היא מציעה מניפת צבעים אחידה שעליה נשענים אופנה, עיצוב פנים וגרפיקה, ומאז שנת 2000 היא בוחרת כל שנה את צבע השנה הבאה.",
+    "הכתבה שואלת אם החברה מנבאת טרנדים או יוצרת אותם, ומי מרוויח מכך."
    ],
    "images": [
-    "https://image-resizer-walla.walla.cloud/image/2026/12/1/images/1796206792509_walla-media-picture_4000x2668.webp?aspectRatio=16%3A9&width=1200&quality=75",
-    "https://image-resizer-walla.walla.cloud/image/2026/7/1/images/1782984505793_walla-media-picture_48x45.webp?aspectRatio=1%3A1&width=1920&quality=75",
-    "https://image-resizer-walla.walla.cloud/image/2026/7/1/images/1782984209166_walla-media-picture_48x45.webp?aspectRatio=1%3A1&width=1920&quality=75",
-    "https://image-resizer-walla.walla.cloud/image/2026/7/1/images/1782984287813_walla-media-picture_48x45.webp?aspectRatio=1%3A1&width=1920&quality=75",
-    "https://image-resizer-walla.walla.cloud/image/2026/7/1/images/1783431944500_walla-media-picture_128x129.webp?width=64&quality=75"
-   ],
-   "sources": [
-    {
-     "name": "וואלה",
-     "url": "https://www.walla.co.il/news/israel/383965571"
-    }
-   ],
-   "time": "2026-12-11T09:53:52+00:00",
-   "readMin": 0.6
-  },
-  {
-   "id": "1fde3b7814",
-   "type": "video",
-   "category": "surgvideo",
-   "headline": "CataractCoach 3140: האם לנטוש את החתך כשיש prolapse חמור של הקשתית?",
-   "paragraphs": [
-    "לפי תיאור הסרטון: prolapse חמור של הקשתית בתחילת הניתוח עשוי להעיד על בעיה בארכיטקטורת החתך (קצר, אחורי מדי או פעור), על לחץ אחורי מוגבר או על IFIS. במקום לדחוף שוב ושוב את הקשתית הפגועה דרך המנהרה, מוצע כתרגיל הצלה לפרוק את החדר הקדמי דרך paracentesis."
-   ],
-   "images": [
-    "https://i1.ytimg.com/vi/X30P07BLjAM/hqdefault.jpg"
-   ],
-   "sources": [
-    {
-     "name": "Cataract Coach (Uday Devgan)",
-     "url": "https://www.youtube.com/watch?v=X30P07BLjAM"
-    }
-   ],
-   "time": "2026-12-11T10:00:01+00:00",
-   "readMin": 0.6,
-   "topic": "cataract",
-   "videoId": "X30P07BLjAM",
-   "channel": "Cataract Coach (Uday Devgan)"
-  },
-  {
-   "id": "ea88609bb1",
-   "type": "article",
-   "category": "ai",
-   "headline": "אחרי 14 שנה: מהנדס בכיר בגוגל מתפטר בגלל “הקצב הפזיז” של פיתוח AI",
-   "paragraphs": [
-    "ג׳ף קלינגנר, מהנדס בגוגל 14 שנה, התפטר בפומבי. לדבריו, החברה הפרה את ההבטחה שלא לפתח AI לנשק אוטונומי, והוא מודאג מ“הקצב הפזיז” של הפיתוח בגוגל ובמעבדות המובילות האחרות.",
-    "“כשמשתמשים ב־AI כדי לשפר AI, הדברים מתקדמים מהר ממה שאנחנו יכולים להתמודד”, כתב במכתב ההתפטרות. הוא מודאג גם מיכולת AI לאפשר יצירת מגפות מהונדסות.",
-    "הוא מצטרף לרשימה גדלה של עובדי מעבדות AI שעזבו השנה, בהם חוקר לשעבר של Anthropic שעזב בספטמבר ועוסק כיום בקידום רגולציה."
-   ],
-   "images": [
-    "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024",
-    "https://techcrunch.com/wp-content/uploads/2025/04/RebeccaBellan_default-large-1-e1787760589727.jpg?w=150"
-   ],
-   "sources": [
-    {
-     "name": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
-    }
-   ],
-   "time": "2026-12-10T21:14:59+00:00",
-   "readMin": 0.7
-  },
-  {
-   "id": "ba5db4087f",
-   "type": "video",
-   "category": "surgvideo",
-   "headline": "CataractCoach 3139: פאקו וגוניוטומיה בעין מלאה בשמן סיליקון",
-   "paragraphs": [
-    "הסרטון עוסק בניתוח משולב בעין עם שמן סיליקון, על האתגרים שלו: פיברוזיס גרעיני צפוף, רפלקס אדום מוגבל, לחץ אחורי חיובי וסיכון להגירת שמן לחדר הקדמי. לפי התיאור, צביעת הקפסולה הקדמית ב־trypan blue ושימוש ב־iris hooks להרחבת אישון שמתרחב בצורה לקויה מספקים את הראות הנדרשת."
-   ],
-   "images": [
-    "https://i2.ytimg.com/vi/uJ5nqxoYLoQ/hqdefault.jpg"
-   ],
-   "sources": [
-    {
-     "name": "Cataract Coach (Uday Devgan)",
-     "url": "https://www.youtube.com/watch?v=uJ5nqxoYLoQ"
-    }
-   ],
-   "time": "2026-12-10T10:00:26+00:00",
-   "readMin": 0.6,
-   "topic": "cataract",
-   "videoId": "uJ5nqxoYLoQ",
-   "channel": "Cataract Coach (Uday Devgan)"
-  },
-  {
-   "id": "39f808ef63",
-   "type": "article",
-   "category": "economy",
-   "headline": "סוף לחגיגת ה־Airbnb? המדינה בדרך להסדרת השכרת הדירות לטווח קצר",
-   "paragraphs": [
-    "ועדה בין־משרדית בראשות מנכ״ל משרד התיירות המליצה: כל דירה המושכרת לתיירים תירשם במרשם ארצי דיגיטלי, ומספר ימי ההשכרה ללא היתר תכנוני יוגבל בחקיקה.",
-    "רשויות מקומיות יוכלו לקבוע מכסות ולהגביל את הפעילות לאזורים מסוימים. מי שירצה להשכיר מעבר למכסה יקבל מסלול תכנוני מקל.",
-    "היקף הענף: כ־19 אלף נכסים, 2.8 מיליון לינות ופדיון של כ־1.75 מיליארד ש״ח בשנה — כ־15% מהתיירים הנכנסים וכ־6% מתיירי הפנים."
-   ],
-   "images": [
-    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/10/SJUVmrOe7e/SJUVmrOe7e_0_312_3000_1689_0_large.jpg",
-    "https://ynet-pic1.yit.co.il/picserver5/crop_images/2021/09/23/HJ3CMaY7K/HJ3CMaY7K_0_0_200_200_0_medium.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/02/17/rygAFauZ0011e/rygAFauZ0011e_0_0_2448_1587_0_x-large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/10/Hkv2CVOlQe/Hkv2CVOlQe_0_0_1066_1599_0_x-large.jpg"
-   ],
-   "sources": [
-    {
-     "name": "ynet",
-     "url": "https://www.ynet.co.il/economy/article/bkvfrndgqe"
-    }
-   ],
-   "time": "2026-12-10T15:25:24+00:00",
-   "readMin": 0.6
-  },
-  {
-   "id": "c2e4918228",
-   "type": "video",
-   "category": "surgvideo",
-   "headline": "RetinaRounds 254: צביעה under air בקילוף קרומים",
-   "paragraphs": [
-    "מקרה של ד״ר Frederic Aissani מ־Cambrai בצרפת: צבע כפול בשילוב צביעה under air משפרים את ההדמיה ואת הניגודיות בזמן קילוף קרום, לפי תיאור הסרטון."
-   ],
-   "images": [
-    "https://i3.ytimg.com/vi/n-ZC2rFyj6E/hqdefault.jpg"
-   ],
-   "sources": [
-    {
-     "name": "Retina Rounds",
-     "url": "https://www.youtube.com/watch?v=n-ZC2rFyj6E"
-    }
-   ],
-   "time": "2026-12-07T10:00:37+00:00",
-   "readMin": 0.5,
-   "topic": "retina",
-   "videoId": "n-ZC2rFyj6E",
-   "channel": "Retina Rounds"
-  },
-  {
-   "id": "fbf9290ec8",
-   "type": "article",
-   "category": "culture",
-   "headline": "דון מקלין, מחבר “אמריקן פאי”, מת בגיל 81",
-   "paragraphs": [
-    "דון מקלין מת בגיל 81 מדום לב בפאלם ספרינגס, קליפורניה. בצער הגדול אישר מנהלו: “הוא היה גאון מוזיקלי, לסגנון שלו לא היה אח ורע”.",
-    "“American Pie” (1971, כמעט תשע דקות) נולד מזיכרון ילדות: ב־1959 למד כנער מחלק עיתונים על התרסקות המטוס שבו נהרג באדי הולי. “היום שבו המוזיקה מתה” הפך לשם האסון. השיר הגיע למקום הראשון ב־Billboard.",
-    "גם אחרי יותר מחצי מאה הוא חי: חצה מיליארד השמעות בספוטיפיי ושימש בטיקטוק לטרנד פרידה מילדות. להיט נוסף, Vincent, נכתב על ואן גוך."
-   ],
-   "images": [
-    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/10/B1IG3qug7g/B1IG3qug7g_0_86_2934_1652_0_large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2018/03/27/8432971/8432971_0_151_5100_2869_0_x-large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/10/B1IG3qug7g/B1IG3qug7g_0_68_2934_1651_0_x-large.jpg"
-   ],
-   "sources": [
-    {
-     "name": "ynet",
-     "url": "https://www.ynet.co.il/entertainment/article/rye66y00gmx"
-    }
-   ],
-   "time": "2026-12-10T21:31:04+00:00",
-   "readMin": 0.7
-  },
-  {
-   "id": "103771de34",
-   "type": "video",
-   "category": "surgvideo",
-   "headline": "RetinaRounds 241: האם flap זמני יחיד של ILM מספיק לסגירת חור מקולרי?",
-   "paragraphs": [
-    "השאלה: האם flap זמני אחד של ILM יסגור חור מקולרי בלי קילוף ILM היקפי? לפי התיאור, מחקרים רבים הראו תוצאות סגירה דומות לאלה של flap מסורתי. המנתח האורח Andres Lisker בוחן זאת במקרה מהחיים."
-   ],
-   "images": [
-    "https://i2.ytimg.com/vi/-GU6nyoCCw4/hqdefault.jpg"
-   ],
-   "sources": [
-    {
-     "name": "Retina Rounds",
-     "url": "https://www.youtube.com/watch?v=-GU6nyoCCw4"
-    }
-   ],
-   "time": "2026-08-29T09:00:03+00:00",
-   "readMin": 0.5,
-   "topic": "retina",
-   "videoId": "-GU6nyoCCw4",
-   "channel": "Retina Rounds"
-  },
-  {
-   "id": "e2c09e8154",
-   "type": "article",
-   "category": "politics",
-   "headline": "“לא מגיע עם D9, כן עם טרקטור”: סדר היום של שר המשפטים החדש",
-   "paragraphs": [
-    "עודד פורר (ישראל ביתנו) נכנס למשרד המשפטים במקום יריב לוין, ובמערכת המשפט מדווחים על אנחת רווחה אחרי ארבע שנים של עימות. הבוקר שוחח עם נשיא העליון יצחק עמית והשניים הביעו רצון בקשרי עבודה שוטפים.",
-    "אם הממשלה תמלא את ימיה, ייקח חלק מרכזי במינוי ארבעה שופטי עליון שחסרים כבר עכשיו, בבחירת יועץ משפטי לממשלה במקום גלי בהרב־מיארה ובמחליף לפרקליט המדינה.",
-    "לפי ynet הוא רפורמטור מטבעו: יעדיף לשפר את השירות המשפטי לאזרח, ובין יעדיו בתי משפט ייעודיים לפשיעה חמורה ושימוש ברוגלות. מקורביו: “הוא לא מגיע עם D9, אבל כן עם טרקטור”."
-   ],
-   "images": [
-    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/07/H1Q4dZ8h00zx/H1Q4dZ8h00zx_366_0_1830_1031_0_large.jpg",
-    "https://ynet-pic1.yit.co.il/picserver5/crop_images/2021/07/29/ByVqeWeJK/ByVqeWeJK_0_0_200_200_0_medium.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/09/07/H1Q4dZ8h00zx/H1Q4dZ8h00zx_0_0_2560_1441_0_x-large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/BJm7VVtlXg/BJm7VVtlXg_0_0_850_479_0_x-large.jpg"
-   ],
-   "sources": [
-    {
-     "name": "ynet",
-     "url": "https://www.ynet.co.il/news/article/hjjyjxkexg"
-    }
-   ],
-   "time": "2026-12-11T10:29:27+00:00",
-   "readMin": 0.7
-  },
-  {
-   "id": "7c1eeae906",
-   "type": "video",
-   "category": "surgvideo",
-   "headline": "Retina Tips: מ־LHEP שנצפה בהמתנה לחור מקולרי עובר־עובי",
-   "paragraphs": [
-    "מטופל בן 70 עם חור למלרי הקשור ל־LHEP טופל בהמתנה כי ראייתו הייתה 20/20. אחרי ארבעה חודשים הראייה ירדה בפתאומיות וה־OCT הראה התקדמות לחור מקולרי עובר־עובי. בוצעה PPV עם גרימה זהירה של PVD, ואחריה קילוף."
-   ],
-   "images": [
-    "https://i4.ytimg.com/vi/S8sM9jprnro/hqdefault.jpg"
-   ],
-   "sources": [
-    {
-     "name": "Retina Tips",
-     "url": "https://www.youtube.com/watch?v=S8sM9jprnro"
-    }
-   ],
-   "time": "2026-10-13T16:59:27+00:00",
-   "readMin": 0.5,
-   "topic": "retina",
-   "videoId": "S8sM9jprnro",
-   "channel": "Retina Tips"
-  },
-  {
-   "id": "1be9414ccd",
-   "type": "article",
-   "category": "health",
-   "headline": "“אתם לא יודעים מה אתם בולעים”: טרנד תוספי האיברים הפנימיים",
-   "paragraphs": [
-    "בארה״ב צובר תאוצה טרנד של כמוסות מאיברים פנימיים טחונים — כבד, כליות, לב, אשכים ועוד — עם הבטחות לאנרגיה, חיסון חזק, עור נקי, הורמונים מאוזנים ואפילו חשק מיני.",
-    "יש בזה גרעין אמת: כבד בקר עשיר מאוד בוויטמינים — פי 23 יותר B12 ופי 26 יותר פולאט מבשר טחון, לפי מאגר משרד הבריאות.",
-    "אבל באותו כבד כמעט פי חמישה כולסטרול ופי 157 נחושת. לפי הכתבה, ההבטחות של המשווקים מגיעות עם “עוד יותר סימני שאלה”."
-   ],
-   "images": [
-    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/r149iXteXx/r149iXteXx_0_91_1000_563_0_large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/06/23/SkK8hJuMzg/SkK8hJuMzg_1_63_1000_567_0_xx-large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/11/S1l45s7Kx7l/S1l45s7Kx7l_0_91_1000_563_0_x-large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/11/29/Sy10DtKk7l/Sy10DtKk7l_92_192_828_1103_0_medium.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/01/B1rLMn2kmx/B1rLMn2kmx_0_27_1000_563_0_x-large.jpg"
-   ],
-   "sources": [
-    {
-     "name": "ynet",
-     "url": "https://www.ynet.co.il/health/article/bkb5bo2jme"
-    }
-   ],
-   "time": "2026-12-11T04:00:00+00:00",
-   "readMin": 0.6
-  },
-  {
-   "id": "0997976824",
-   "type": "article",
-   "category": "ai",
-   "headline": "מוזילה מצאה 146 באגים בפיירפוקס בשלושה שבועות עם GPT‑6 Cyber",
-   "paragraphs": [
-    "מוזילה בנתה תהליך עבודה סוכני (agentic) סביב GPT‑6 Cyber שמצא 146 באגים בקוד הנוכחי של פיירפוקס בתוך כשלושה שבועות, 17 מהם בחומרה גבוהה — בדפדפן שהצוות מקשיח כבר עשרות שנים.",
-    "המודל סרק קוד, חשדות נבדקו בכלי ה־fuzzing הקיימים של מוזילה, והתהליך הפיק מקרי בדיקה הניתנים לשחזור ותיקונים מוצעים. מעטפת הפייתון הדקה סביב Codex SDK מנהלת את התזמור.",
-    "כל ממצא מאומת עובר סקירה של מהנדסים בני אנוש לפני מיזוג לקוד. שימו לב: הפרסום מגיע מ־OpenAI עצמה."
-   ],
-   "images": [
-    "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
-    "https://images.ctfassets.net/kftzwdyauwt9/5q4VOt40pfrhHPZH1rJqGD/6aeaf059327df5697f8c0118b2256412/Intuit-NightFalcon-art-card.png?w=3840&q=90&fm=webp",
-    "https://images.ctfassets.net/kftzwdyauwt9/17XC18jG1Vt9dEIify6yzP/6a655e923838191e798befc500b97b97/GoDaddy-Art-Card-1080x1080.png?w=3840&q=90&fm=webp",
-    "https://images.ctfassets.net/kftzwdyauwt9/7mfDJaGQCldY0Jgf79EXQK/7b6185f4288b3428e6540950c59f1857/ifood-customer-story-card.png?w=3840&q=90&fm=webp"
-   ],
-   "sources": [
-    {
-     "name": "OpenAI",
-     "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
-    }
-   ],
-   "time": "2026-12-11T00:00:00+00:00",
-   "readMin": 0.6
-  },
-  {
-   "id": "197d227669",
-   "type": "article",
-   "category": "leisure",
-   "headline": "יום גשום בנתניה: קפה ורוד, גלריה על הצוק וכפר עם צ׳אי חם",
-   "paragraphs": [
-    "כתבת גלובס יצאה לתפור יום בנתניה בעיצומה של הסערה. בית הקפה Yam Yam בחוף פולג היה סגור בגלל מזג האוויר, אז עברה לקפה Jorno עם כיסאות ורודים, ויטרינת מאפים ופסל לב מתכת על הטיילת.",
-    "אחר כך: “גלריה על הצוק”, הגלריה העירונית על מצוק הכורכר. שתי תערוכות — “המבט והכתם הריק” של 15 תלמידי הצייר אלי שמיר, ו“משקל האדמה”, תערוכת היחיד של שמיר.",
-    "סוף היום: כפר עם צ׳אי חם, טראפלס שוקולד ומסאז׳, שהכותבת מכנה “הכפר שהביא את קופנגן לנתניה”. הפרטים בכתבה המלאה."
-   ],
-   "images": [
-    "https://res.cloudinary.com/globes/image/upload/t_800X392/v1796828734/%D7%90%D7%95%D7%9B%D7%9C_01_-_%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_d8lrac.jpg",
-    "https://res.cloudinary.com/globes/image/upload/v1642335568/Digital/article/typewriter-2_xv4zrr.png",
-    "https://res.cloudinary.com/globes/image/upload/t_550X400/v1796828491/27a37d4e-d238-47fb-9d69-b3e368e90c20_dzobxj.jpg",
-    "https://res.cloudinary.com/globes/image/upload/t_550X400/v1796828415/%D7%90%D7%95%D7%9B%D7%9C_03_bzbqdf.jpg",
-    "https://res.cloudinary.com/globes/image/upload/t_200X210/v1772016317/one%20time%20use%20only/NRF_7089_l3ubon.jpg"
+    "https://res.cloudinary.com/globes/image/upload/t_800X392/v1796909835/Gemini_Generated_Image_mx25upmx25upmx25_bewhul.jpg",
+    "https://res.cloudinary.com/globes/image/upload/v1796913416/1920_p3shxw.jpg",
+    "https://res.cloudinary.com/globes/image/upload/t_270X270/v1796913486/cot56_eaxcls.jpg"
    ],
    "sources": [
     {
      "name": "גלובס",
-     "url": "https://www.globes.co.il/news/article.aspx?did=1001566802#utm_source=RSS"
+     "url": "https://www.globes.co.il/news/article.aspx?did=1001567060#utm_source=RSS"
     }
    ],
-   "time": "2026-12-11T13:56:00+00:00",
-   "readMin": 0.7
-  },
-  {
-   "id": "61a08cdba4",
-   "type": "article",
-   "category": "economy",
-   "headline": "בזק מתקרבת למהלך היסטורי: צ׳ק של 1.2 מיליארד ש״ח",
-   "paragraphs": [
-    "ועדה של משרד התקשורת ממליצה לבטל את ההפרדה המבנית בין בזק ל־yes — מהלך שבבזק מייחלים לו שנים. המניה זינקה ביותר מ־6% בבורסה.",
-    "המהלך יאפשר לבזק ליהנות מנכס מס של כ־1.2 מיליארד ש״ח, הנובע מהפסדים צבורים של yes, לצד התייעלות תפעולית והגדלת הכנסות.",
-    "ההפרדה הוטלה בגלל מעמדה הדומיננטי של בזק. המתווה כולל חברה בת שאליה יועברו התשתיות, ומיזוג yes לתוך בזק, בכפוף לתנאים."
-   ],
-   "images": [
-    "https://res.cloudinary.com/globes/image/upload/t_800X392/v1719408182/direct/%D7%A6%D7%99%D7%9C%D7%95%D7%9D_%D7%97%D7%9F_%D7%9B%D7%9C%D7%99%D7%A4%D7%94_%D7%9C%D7%95%D7%99_%D7%A6%D7%99%D7%9C%D7%95%D7%9E%D7%99_%D7%90%D7%95%D7%95%D7%99%D7%A8_wuamea.jpg",
-    "https://res.cloudinary.com/globes/image/upload/v1642335568/Digital/article/typewriter-2_xv4zrr.png",
-    "https://res.cloudinary.com/globes/image/upload/t_200X210/v1619516374/direct/5502_uxzmz1.jpg",
-    "https://res.cloudinary.com/globes/image/upload/t_200X210/v1605537990/COT_Pic/%D7%94%D7%A7%D7%A0%D7%99%D7%95%D7%9F_%D7%94%D7%92%D7%93%D7%95%D7%9C_%D7%A4%D7%AA%D7%97_%D7%AA%D7%A7%D7%95%D7%94_-_%D7%A1%D7%99%D7%95%D7%9F_%D7%A4%D7%A8%D7%92_su23qn.jpg",
-    "https://res.cloudinary.com/globes/image/upload/t_200X210/v1785421280/400_oln4gr.jpg"
-   ],
-   "sources": [
-    {
-     "name": "גלובס",
-     "url": "https://www.globes.co.il/news/article.aspx?did=1001567142#utm_source=RSS"
-    }
-   ],
-   "time": "2026-12-11T10:22:00+00:00",
+   "time": "2026-12-12T06:03:00+00:00",
    "readMin": 0.6
   },
   {
-   "id": "dffd2147f9",
-   "type": "article",
-   "category": "culture",
-   "headline": "המחיר הנפשי של משפיעניות הרשת",
-   "paragraphs": [
-    "דניאל עמית וליאור מארס הצהירו לאחרונה על פסק זמן בעקבות קשיים נפשיים, ו־ynet בוחן מה עובר על מי שחיות מול עוקבים בלי הפסקה.",
-    "יובל כספית (154 אלף עוקבים) מספרת איך בבוקר שאחרי חתונתה גילתה ב״פור יו״ ריל אחרי ריל על החתונה: פרודיות, עמודי בידור ותגובות פוגעניות על השמלה, הטקס והמוזיקה.",
-    "היא סגרה את הטלפון ואמרה “נטפל בזה מחר”, ניסתה להרחיק את זה מבעלה — ועוד באותו בוקר החליפה את השמלה הלבנה בשכפ״ץ ועברה למוד של ניהול משברים. ולא בפעם הראשונה."
-   ],
-   "images": [
-    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/rk00sDoSl7e/rk00sDoSl7e_0_0_1920_1080_0_large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/08/HJnSLjBlmx/HJnSLjBlmx_0_0_1187_1524_0_x-large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/08/BJ4hr8iHg7l/BJ4hr8iHg7l_0_0_499_605_0_x-large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/08/S1MnSLoHeQx/S1MnSLoHeQx_0_591_2250_1688_0_x-large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/08/HJg3SUoHeQl/HJg3SUoHeQl_3_132_736_1285_0_x-large.jpg"
-   ],
-   "sources": [
-    {
-     "name": "ynet",
-     "url": "https://www.ynet.co.il/entertainment/article/yokra14983551"
-    }
-   ],
-   "time": "2026-12-10T22:00:00+00:00",
-   "readMin": 0.6
-  },
-  {
-   "id": "821f6ba611",
-   "type": "article",
-   "category": "ai",
-   "headline": "וורן מכוונת ל־AI: אחריות פלילית למנהלים, ו“הלאמה רכה” על השולחן",
-   "paragraphs": [
-    "אליזבת וורן, שתעמוד בראש ועדת הבנקאות של הסנאט כשהדמוקרטים יהיו הרוב ב־3 בינואר, אמרה שתפעל לרסן AI — כולל אחריות פלילית: “גם מאסר, אם מישהו נפגע”.",
-    "היא דורשת רגולטור חדש ל־AI, איסור על מודלים משפרי־עצמם וחסימת מודלים שלא עומדים בתקני בטיחות. את קריאות הרגולציה של מנהלי הטכנולוגיה היא מגדירה “בעלות אמינות נמוכה”.",
-    "בנפרד, לפי Axios, בממשל ובחברות המובילות בוחנים “הלאמה רכה”: סיווג מחקר או אישור פדרלי לפני פריסת מודלים מתקדמים. הבעיה: רבים מהחוקרים אינם אזרחי ארה״ב ולא יוכלו לקבל סיווג ביטחוני."
-   ],
-   "images": [
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307446050.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/Lauren_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C0.0075757575757578%2C100%2C99.984848484848&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/xtra-muse-2-pro.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
-    "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2268143806.jpg?quality=90&strip=all&crop=0%2C0.0062492188476426%2C100%2C99.987501562305&w=2400"
-   ],
-   "sources": [
-    {
-     "name": "The Verge",
-     "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
-    },
-    {
-     "name": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
-    }
-   ],
-   "time": "2026-12-11T16:05:06+00:00",
-   "readMin": 0.7
-  },
-  {
-   "id": "4a9c4d600f",
+   "id": "ed1401b0e6",
    "type": "podcast",
    "category": "podcasts",
-   "headline": "אסטרטגיה עם גפן: זה הגיע. מה עכשיו?",
+   "headline": "חיות כיס: כיסון 27, וורן באפט, המיליארדר הצנוע",
    "paragraphs": [
-    "הסופר־אינטליגנציה כבר כאן, והשאלה למה עדיין לא נהנים ממנה ואיך הפכנו בעצמנו לצוואר הבקבוק. בפרק קצר ואישי: איך חברות עוקפות את עצמן באמצעות תאום דיגיטלי, ומה כל אחד צריך לעשות עכשיו עם הכסף, הקריירה והילדים."
+    "האיש השביעי העשיר בעולם הלך לעולמו. הוא תרם את כל הונו לצדקה, נסע במכונית ישנה וביקש שהממשלה תגבה ממנו יותר מסים. דיוקן של גורו ההשקעות שחינך דורות של משקיעים, עם אבנר סטפק, בהגשת צליל אברהם."
    ],
    "images": [
-    "https://is1-ssl.mzstatic.com/image/thumb/Podcasts127/v4/24/51/5f/24515f89-56f0-7fb6-a46c-122ea55c36e7/mza_1936038069237247186.jpg/600x600bb.jpg"
+    "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2c/6a/19/2c6a19f4-0bbc-4dfb-f9d7-be6ad9954cf9/mza_13219943273970302781.jpg/600x600bb.jpg"
    ],
    "sources": [
     {
-     "name": "חצי שעה של השראה עם ערן גפן",
-     "url": "https://soundcloud.com/user-459490827/dhl0dnkuaiai"
+     "name": "חיות כיס Hayot Kiss",
+     "url": "https://omny.fm/shows/hayot-kiss/27-2"
     }
    ],
-   "time": "2026-11-30T05:16:38+00:00",
+   "time": "2026-12-03T14:50:10+00:00",
    "readMin": 0.3,
-   "duration": "23 דק׳",
-   "show": "חצי שעה של השראה עם ערן גפן",
-   "audio": "https://feeds.soundcloud.com/stream/2446988754-user-459490827-dhl0dnkuaiai.mp3"
+   "show": "חיות כיס Hayot Kiss",
+   "audio": "https://traffic.omny.fm/d/clips/23f697a0-7e6a-4e96-a223-a82c00962b12/dbe32976-5401-4c93-87ed-a919008d58ae/2006fb68-4a29-4478-8fc1-b51500f0cd89/audio.mp3?utm_source=Podcast&in_playlist=1ea69f94-8d46-4ff2-aaca-a919008d58b8"
+  },
+  {
+   "id": "c58fd9dffc",
+   "type": "study",
+   "category": "medical",
+   "headline": "קטרקט במבוגרים עם אמבליופיה: שיפור ראייה דומה, אך תקרה נמוכה יותר",
+   "paragraphs": [
+    "מחקר רטרוספקטיבי (Clin Ophthalmol) השווה 96 מבוגרים עם אמבליופיה ל־96 בלי, שעברו ניתוח קטרקט ב־2013 עד 2023, וכן עיניים אמבליופיות מול העין השנייה אצל מי שעברו ניתוח דו־צדדי.",
+    "לקבוצת האמבליופיה היו יותר גורמי סיכון (57.3% לעומת 41.7%), בעיקר ציר קצר (22.9% לעומת 5.2%) וקטרקט בוגר (18.8% לעומת 5.2%). שיעורי סיבוכים תוך־ניתוחיים לא נבדלו (6.3% לעומת 2.1%, p = 0.279). BCVA אחרי הניתוח היה טוב יותר בקבוצה ללא אמבליופיה (LogMAR 0.10 מול 0.30), אך השיפור היה דומה: ‎־0.12 מול ‎־0.15 (p = 0.859).",
+    "המסקנה: אמבליופיה מציבה תקרה לראייה, ו־BCVA לפני הניתוח הוא מנבא חזק יותר, אך מבוגרים עם אמבליופיה עדיין משיגים שיפור משמעותי. מחקר רטרוספקטיבי של מרכז אחד."
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Clin Ophthalmol",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43157481/"
+    },
+    {
+     "name": "DOI",
+     "url": "https://doi.org/10.2147/OPTH.S649030"
+    }
+   ],
+   "time": "2026-12-04T00:00:00+00:00",
+   "readMin": 0.7,
+   "topic": "cataract",
+   "meta": "רטרוספקטיבי · 96 לעומת 96 · Clin Ophthalmol"
+  },
+  {
+   "id": "4668045cdd",
+   "type": "article",
+   "category": "politics",
+   "headline": "אחרי ההשבעה: הרשימה המשותפת, רע״ם ומה מצפים מהממשלה החדשה",
+   "paragraphs": [
+    "בחברה הערבית נרשמת הקלה אחרי סיום ממשלת נתניהו, לצד ציפייה דרוכה. ממשלת איזנקוט זכתה לאמון ב־58 מול 50, ושמונת חברי רע״ם היו הקולות המכריעים, בעוד חברי הרשימה המשותפת נמנעו.",
+    "רע״ם מעוניינת להצטרף לקואליציה ודורשת, לפי ynet, תוכנית נגד אלימות ופשיעה, תוכנית חומש חדשה לפיתוח החברה הערבית, פתרונות לקרקע ולדיור והכרה בכפרים הלא מוכרים. מנסור עבאס אמר ל־ynet שאין הסכמים, גם לא בעל פה, ושלא רצה לעכב את הקמת הממשלה.",
+    "השאלות הפתוחות: האם רע״ם תיכנס לקואליציה, והאם איזנקוט יתן לה מקום סביב שולחן ההחלטות. מעמד המשותפת נותר גם הוא פתוח."
+   ],
+   "images": [
+    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/B1J5Lxwl7e/B1J5Lxwl7e_0_0_850_479_0_large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/09/HyFUwlweXe/HyFUwlweXe_0_0_850_199_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/picserver5/crop_images/2021/11/02/rkVkfsAUF/rkVkfsAUF_0_0_200_200_0_medium.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/09/B1J5Lxwl7e/B1J5Lxwl7e_0_0_850_479_0_x-large.jpg",
+    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/10/SJxd1o800g7x/SJxd1o800g7x_0_0_1280_693_0_x-large.jpg"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bydcd3tlme"
+    }
+   ],
+   "time": "2026-12-12T07:22:17+00:00",
+   "readMin": 0.7
+  },
+  {
+   "id": "59eaeab93f",
+   "type": "article",
+   "category": "ai",
+   "headline": "בינה מלאכותית ב־IVF: אף אחד לא יודע אם זה עוזר",
+   "paragraphs": [
+    "MIT Technology Review מדווח שרופאים וחוקרים בוחנים שימוש ב־AI ובאוטומציה ב־IVF: בחירת זרע, ניתוח ביציות, סיוע להפריה והתאמה אישית של טיפולים. כבר נולדו תינוקות “שהושגו בעזרת רובוט”, וחברה אחת מנסה לאוטמט כמעט את כל התהליך.",
+    "התומכים מקווים לשפר את היעילות, להוזיל ולהשוות תוצאות בין מרפאות. הכתבה, שנכתבה בעקבות כנס של ארגון Progress Educational Trust בלונדון, מסכמת שכיום אין ידוע אם ה־AI משפר את התוצאות, והוא אפילו עלול להחמיר אותן.",
+    "הכתבה מזהירה גם מתופעה בשם “biocreep”, שבגללה שימוש ב־AI עלול דווקא להחמיר תוצאות, ובמקביל לא ברור אם הוא משפר אותן."
+   ],
+   "images": [
+    "https://wp.technologyreview.com/wp-content/uploads/2026/12/ivf-stepb.jpg?resize=1200,600",
+    "https://wp.technologyreview.com/wp-content/uploads/2026/03/Clones-3.jpg?w=840"
+   ],
+   "sources": [
+    {
+     "name": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
+    }
+   ],
+   "time": "2026-12-11T13:10:00+00:00",
+   "readMin": 0.7
+  },
+  {
+   "id": "b31ca225dc",
+   "type": "study",
+   "category": "medical",
+   "headline": "ERM אידיופתי: החזרת אור ו־CVI כסמנים. BCVA לפני ניתוח הוא המנבא היחיד",
+   "paragraphs": [
+    "מחקר רטרוספקטיבי (Graefes Arch) פיתח שיטה כמותית למדידת החזרת אור משכבות הרשתית החיצונית והפנימית ביחס ל־RPE ב־iERM, ובחן קשר ל־CVI ולתוצאי ראייה. נכללו 40 עיניים שעברו כריתת זגוגית, במעקב של 3 ו־12 חודשים.",
+    "BCVA בתחילת הדרך היה המנבא העצמאי היחיד ל־BCVA בשלושה חודשים (p = 0.016). ה־CVI קשור הפוך להחזרת האור בעיניים החולות בלבד. אחרי הניתוח BCVA השתפר וה־CVI ירד, והחזרת האור הפנימית עלתה ונשארה גבוהה.",
+    "הכותבים רואים בממצאים רמז למנגנון מתיחה בפגיעה בפוטורצפטורים, אך מגדירים את הסמנים כחקרניים בלבד: הרפרודוקטיביות נמוכה עד בינונית (ICC 0.07 עד 0.52) והמדגם קטן."
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Graefes Arch Clin Exp Ophthalmol",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43127065/"
+    },
+    {
+     "name": "DOI",
+     "url": "https://doi.org/10.1007/s00417-026-07639-w"
+    }
+   ],
+   "time": "2026-12-03T00:00:00+00:00",
+   "readMin": 0.6,
+   "topic": "retina",
+   "meta": "רטרוספקטיבי · 40 עיניים · מעקב 12 חודשים · Graefes Arch"
+  },
+  {
+   "id": "bfaf88998d",
+   "type": "video",
+   "category": "surgvideo",
+   "headline": "Deepak Megur: ניתוח קטרקט ילדים, קפסולורקסיס אחורי וויטרקטומיה קדמית",
+   "paragraphs": [
+    "לפי הכותרת בלבד: סרטון של ד״ר דיפאק מגור על ניתוח קטרקט בילדים הכולל קפסולורקסיס אחורי וויטרקטומיה קדמית. אין בסרטון תיאור כתוב, ולכן אי אפשר לפרט מעבר לכותרת."
+   ],
+   "images": [
+    "https://i1.ytimg.com/vi/4FGaI3V612U/hqdefault.jpg"
+   ],
+   "sources": [
+    {
+     "name": "Dr Deepak Megur",
+     "url": "https://www.youtube.com/watch?v=4FGaI3V612U"
+    }
+   ],
+   "time": "2026-12-08T06:11:38+00:00",
+   "readMin": 0.5,
+   "topic": "cataract",
+   "videoId": "4FGaI3V612U",
+   "channel": "Dr Deepak Megur"
+  },
+  {
+   "id": "2c3c58b0b8",
+   "type": "study",
+   "category": "medical",
+   "headline": "ויטרקטומיה ב־SFIOL: ב־66% מהמאמרים אי אפשר לדעת כמה זגוגית הוסרה",
+   "paragraphs": [
+    "סקירת היקף (Clin Ophthalmol) מיפתה כיצד מדווחים על ניהול הזגוגית בניתוחי IOL מקובע לסקלרה (SFIOL). נכללו 130 מחקרים עם 12,977 עיניים, שנתנו 152 רשומות טקסונומיה: 47 AV ו־105 PPV.",
+    "ב־101 מתוך 152 רשומות (66.4%) לא ניתן היה לקבוע את היקף הסרת הזגוגית. מאפייני ההסרה דווחו ב־38.2%, פעולות בטיחות לרשתית ב־19.1% והדמיית הזגוגית ב־9.2% בלבד, והמינוח השתנה בין מחקרים.",
+    "המסקנה: התוויות AV ו־PPV לבדן אינן מספיקות לתיאור הגישה, ודיווח מפורט יותר יאפשר השוואה בין תוצאות. הטקסונומיה המוצעת עוד טעונה בדיקת שחזוריות."
+   ],
+   "images": [],
+   "sources": [
+    {
+     "name": "Clin Ophthalmol",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43152065/"
+    },
+    {
+     "name": "DOI",
+     "url": "https://doi.org/10.2147/OPTH.S651295"
+    }
+   ],
+   "time": "2026-12-03T00:00:00+00:00",
+   "readMin": 0.5,
+   "topic": "cataract",
+   "meta": "סקירת היקף · 130 מחקרים · 12,977 עיניים · Clin Ophthalmol"
+  },
+  {
+   "id": "c216dbd6eb",
+   "type": "video",
+   "category": "surgvideo",
+   "headline": "Retina Rounds 243: חור מקולרי אחרי PRP",
+   "paragraphs": [
+    "לפי תיאור הסרטון: במקרה מנותקות רשתית מתיחתית סוכרתית וחור מקולרי משני שהתפתחו אחרי PRP. ד״ר מייקל וולק, מארק סרלי ומוחמד סוליימן חולקים טיפים מעשיים לגישה בטוחה להשראת PVD, צביעת ILM ויציבות ה־ILM flap."
+   ],
+   "images": [
+    "https://i2.ytimg.com/vi/9fPZXek2JcQ/hqdefault.jpg"
+   ],
+   "sources": [
+    {
+     "name": "Retina Rounds",
+     "url": "https://www.youtube.com/watch?v=9fPZXek2JcQ"
+    }
+   ],
+   "time": "2026-09-15T09:00:01+00:00",
+   "readMin": 0.5,
+   "topic": "retina",
+   "videoId": "9fPZXek2JcQ",
+   "channel": "Retina Rounds"
+  },
+  {
+   "id": "6613e5594a",
+   "type": "article",
+   "category": "politics",
+   "headline": "ועדת החקירה הממלכתית ל־7 באוקטובר: חיות או פוגלמן?",
+   "paragraphs": [
+    "לפי “הארץ”, המועמדים המרכזיים לראשות ועדת החקירה הממלכתית לטבח ב־7 באוקטובר הם נשיאת העליון בדימוס אסתר חיות וממלא מקום נשיא העליון בדימוס עוזי פוגלמן.",
+    "הממשלה צפויה לפתוח בשבוע הבא בהליך הקמת הוועדה, כולל ניסוח המנדט והעקרונות שלפיהם תפעל.",
+    "לפי הכותרת והתקציר, את יו״ר הוועדה יבחר נשיא בית המשפט העליון. הדיווח קצר, ופרטים נוספים על המועמדים לא נמסרו."
+   ],
+   "images": [
+    "https://img.haarets.co.il/bs/000001a2-6629-d148-a9b7-e6bb50f70000/56/8b/29502e8d45b2b0338859b4529e8b/184836.jpg?precrop=1056,614,x1084,y474&width=1200&height=630&cmsprod",
+    "https://img.haarets.co.il/bs/0000018c-0b6e-de3d-af9e-0bff6a230001/10/ec/c2fc0e46449392a8722c6642cecb/htzmobile.png?&width=320&height=284&cmsprod",
+    "https://img.haarets.co.il/bs/0000018c-0b6e-de3d-af9e-0bff6a230001/10/23/6d9f8fc741a39ab68e594cc6fe87/htzdesktop.png?&width=320&height=277&cmsprod",
+    "https://img.haarets.co.il/bs/0000017f-da5a-d494-a17f-de5bb3260000/54/81/7bcba1117db1f1773c09f4e84b05/2485352681.jpg?precrop=1632,1632,x520,y0&width=48&height=48&cmsprod",
+    "https://img.haarets.co.il/bs/000001a2-5a82-dae2-a9af-7eea0dfb0000/de/9b/86de90604b9e997cb826322f6c42/329437.jpg?precrop=2400,1395,x0,y114&width=204&height=119&cmsprod"
+   ],
+   "sources": [
+    {
+     "name": "הארץ",
+     "url": "https://www.haaretz.co.il/news/politics/2026-12-11/ty-article/.premium/000001a2-6629-d148-a9b7-e6bb50f70000"
+    }
+   ],
+   "time": "2026-12-11T17:50:33+00:00",
+   "readMin": 0.5
   }
  ],
  "brief": {
-  "title": "תקציר ערב",
+  "title": "תקציר בוקר",
   "items": [
    {
-    "text": "איזנקוט נכנס לתפקיד אחרי שהכנסת הביעה אמון בממשלה ברוב של 58 מול 50, ונפגש עם נתניהו לפגישת חפיפה של כשעתיים.",
-    "id": "c4a4aa2a37"
+    "text": "איזנקוט נפגש עם ראשי השב״כ והמוסד בפגישות מקצועיות; אין כרגע החלטה לפטר אותם, והם ייבחנו במבחן המעשה.",
+    "id": "01776decc2"
    },
    {
-    "text": "שר הביטחון ליברמן הציג למטכ״ל סדר עדיפויות: תנאי המשרתים, טיפול בפצועים, חוק גיוס שיעמוד במבחן בג״ץ ותוכנית רב־שנתית לתקציב הביטחון.",
-    "id": "c43bc04c68"
+    "text": "פיצוץ במפעל חומרי נפץ ליד בלגרד גרם לכ־700 פצועים לפי דיווחים, ולפינוי העיירה באריץ׳ מחשש לפיצוצי משנה.",
+    "id": "daa9276354"
    },
    {
-    "text": "בפיצוץ מכונית תופת בקייב נהרגו ארבעה, בהם תת־אלוף בכיר; לפי הארץ, טראמפ אמר שפוטין הסכים להפסקת אש בתקופת החגים.",
-    "id": "ce7ff62bfa"
+    "text": "טראמפ מתנה את הסכם הגרעין האזרחי עם סעודיה בהצטרפות להסכמי אברהם, ימים לפני כניסתו לתוקף.",
+    "id": "4254ec5007"
    },
    {
-    "text": "מנכ״ל אנבידיה העיד בפעם השלישית החודש בקונגרס, הפעם בדיון סגור, בעקבות חשד שהשבבים של החברה הוסטו לסין.",
-    "id": "b291117c9c"
+    "text": "טראמפ הודיע על שתי הפסקות אש קצרות בין רוסיה לאוקראינה בחגים, אחרי תקיפות קטלניות בקייב ובזפוריז׳יה.",
+    "id": "1b88504ac9"
    },
    {
-    "text": "ועדה בין־משרדית המליצה לרשום כל דירה המושכרת לתיירים במרשם ארצי ולהגביל בחוק את ימי ההשכרה ללא היתר תכנוני.",
-    "id": "39f808ef63"
+    "text": "וול סטריט סיימה שבוע שני של ירידות, והבורסות הגדולות בארה״ב עוברות למסחר של 23 שעות ביממה.",
+    "id": "425cc170eb"
    },
    {
-    "text": "בעיניים עם ERM מסוג foveoschisis, מחקר רטרוספקטיבי לא מצא הבדל בראייה אחרי ניתוח בין BSS לאוויר כחומר מילוי.",
-    "id": "85324037b1"
+    "text": "סדרת מקרים קטנה: FGE משני סגר חור מקולרי מתמשך בכל שמונה העיניים אחרי ניתוח ראשוני שנכשל.",
+    "id": "51d2b81206"
    }
   ]
  }
